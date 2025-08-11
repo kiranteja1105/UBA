@@ -1,0 +1,1501 @@
+timestamp,username,ip_address,status,location,device,attempts_last_10m,label
+2025-07-19 02:41:48,user46,121.32.187.14,success,USA,Windows,3,Normal
+2025-07-18 06:17:48,user32,24.212.226.37,failed,UK,Unknown,23,Bot Activity
+2025-07-18 22:02:48,user15,174.4.174.202,failed,Japan,Android,12,Brute Force
+2025-07-18 10:27:48,user7,225.12.23.232,success,USA,Mac,3,Normal
+2025-07-17 18:15:48,user37,146.65.76.201,success,USA,Windows,1,Normal
+2025-07-17 17:32:48,user6,233.66.203.56,success,Brazil,Android,2,Normal
+2025-07-17 23:30:48,user14,75.164.97.63,success,Japan,Android,1,Normal
+2025-07-18 20:20:48,user23,23.200.85.40,success,UK,Android,3,Normal
+2025-07-18 07:02:48,user9,73.108.126.212,failed,USA,Unknown,15,Bot Activity
+2025-07-18 14:14:48,user35,214.37.181.17,success,Germany,Mac,2,Normal
+2025-07-17 09:43:48,user25,70.245.168.132,success,UK,iOS,3,Normal
+2025-07-17 14:00:48,user35,75.181.205.131,failed,UK,Unknown,10,Bot Activity
+2025-07-19 07:18:48,user8,7.236.187.90,failed,Brazil,Android,3,Normal
+2025-07-18 08:20:48,user48,63.135.139.199,success,USA,Linux,3,Normal
+2025-07-18 10:31:48,user12,20.175.140.149,failed,India,Windows,6,Brute Force
+2025-07-19 04:49:48,user2,140.248.166.86,success,UK,Mac,3,Normal
+2025-07-19 05:52:48,user5,11.2.132.75,success,USA,Windows,3,Normal
+2025-07-19 02:34:48,user7,88.61.9.92,success,Japan,Mac,2,Session Hijacking
+2025-07-19 03:08:48,user8,135.33.110.224,success,Brazil,iOS,2,Normal
+2025-07-19 03:56:48,user18,38.27.17.42,success,Japan,iOS,2,Normal
+2025-07-17 17:06:48,user40,161.98.136.192,success,USA,Android,3,Normal
+2025-07-18 19:59:48,user23,9.14.177.10,success,Japan,Windows,1,Normal
+2025-07-18 06:35:48,user30,189.115.170.75,success,UK,Android,2,Normal
+2025-07-17 16:39:48,user48,169.105.57.13,failed,Brazil,Linux,3,Normal
+2025-07-18 19:15:48,user41,72.128.185.129,success,Germany,Windows,3,Normal
+2025-07-18 00:06:48,user50,144.16.195.90,success,Brazil,iOS,1,Normal
+2025-07-19 06:34:48,user43,145.45.218.146,success,USA,Android,1,Normal
+2025-07-18 05:22:48,user10,79.149.84.196,success,USA,Windows,3,Normal
+2025-07-17 16:23:48,user17,240.156.81.19,success,India,Windows,3,Normal
+2025-07-17 08:56:48,user35,94.213.47.223,success,USA,Windows,2,Normal
+2025-07-17 06:41:48,user32,58.205.21.106,failed,India,Mac,20,Brute Force
+2025-07-18 23:39:48,user35,194.212.187.185,failed,India,Android,1,Normal
+2025-07-17 11:22:48,user41,90.92.7.15,success,India,Mac,3,Normal
+2025-07-19 05:52:48,user17,153.55.9.217,failed,Germany,iOS,19,Brute Force
+2025-07-18 01:59:48,user39,162.221.37.139,success,India,Windows,2,Normal
+2025-07-19 04:45:48,user36,156.18.131.145,success,Japan,Unknown,12,Bot Activity
+2025-07-17 11:17:48,user41,82.10.148.209,success,USA,Android,2,Normal
+2025-07-18 20:14:48,user28,62.131.37.156,success,Brazil,iOS,2,Normal
+2025-07-18 10:51:48,user5,113.131.140.13,success,USA,Windows,2,Normal
+2025-07-18 16:51:48,user17,190.147.207.25,failed,USA,Windows,18,Brute Force
+2025-07-18 08:41:48,user34,3.231.150.58,success,Japan,Windows,1,Normal
+2025-07-18 05:19:48,user25,14.165.148.112,failed,Germany,Unknown,17,Bot Activity
+2025-07-17 09:33:48,user17,139.147.109.220,success,Japan,Mac,2,Normal
+2025-07-17 22:45:48,user42,102.89.254.12,success,Brazil,Mac,2,Normal
+2025-07-18 01:23:48,user45,196.132.173.145,success,Japan,Unknown,11,Bot Activity
+2025-07-18 12:05:48,user38,52.169.99.147,success,India,Mac,4,Session Hijacking
+2025-07-17 23:59:48,user10,141.252.238.107,success,Germany,Linux,3,Normal
+2025-07-18 12:34:48,user39,121.85.255.155,failed,Brazil,iOS,11,Brute Force
+2025-07-18 00:14:48,user31,169.100.31.64,failed,India,iOS,19,Brute Force
+2025-07-19 02:10:48,user30,5.187.15.247,success,North Korea,Linux,3,Account Takeover
+2025-07-18 08:10:48,user39,140.128.168.203,success,Japan,Mac,3,Normal
+2025-07-18 07:14:48,user7,187.111.62.174,success,UK,Linux,5,Session Hijacking
+2025-07-18 12:31:48,user43,116.148.104.166,success,North Korea,Android,3,Account Takeover
+2025-07-17 10:27:48,user1,181.20.101.49,failed,UK,Unknown,10,Bot Activity
+2025-07-17 11:52:48,user32,139.145.53.255,success,UK,Mac,3,Normal
+2025-07-17 13:16:48,user28,58.38.25.151,failed,Japan,Windows,6,Brute Force
+2025-07-18 15:01:48,user19,19.165.119.91,success,Brazil,Mac,4,Session Hijacking
+2025-07-19 06:33:48,user16,163.165.202.217,success,Brazil,Android,2,Session Hijacking
+2025-07-19 01:15:48,user36,83.93.227.95,success,USA,Windows,4,Session Hijacking
+2025-07-18 00:54:48,user39,220.107.159.209,failed,UK,Mac,10,Brute Force
+2025-07-17 20:59:48,user47,83.207.6.89,success,India,Windows,2,Normal
+2025-07-18 20:58:48,user15,43.141.202.16,success,Japan,iOS,2,Normal
+2025-07-18 01:54:48,user8,240.179.77.35,success,Japan,Android,2,Normal
+2025-07-19 00:48:48,user7,158.134.95.203,success,Japan,Android,1,Normal
+2025-07-18 04:04:48,user16,160.51.125.30,success,Brazil,Windows,1,Normal
+2025-07-18 06:06:48,user4,126.225.237.165,success,USA,Mac,4,Session Hijacking
+2025-07-19 06:32:48,user4,101.164.224.107,success,UK,Windows,2,Normal
+2025-07-18 18:49:48,user39,199.108.132.75,success,Brazil,Unknown,10,Bot Activity
+2025-07-17 15:42:48,user26,136.163.83.240,success,USA,iOS,1,Normal
+2025-07-18 17:31:48,user42,177.195.36.36,failed,UK,Mac,8,Brute Force
+2025-07-17 07:12:48,user50,254.217.194.114,failed,USA,Linux,11,Brute Force
+2025-07-18 15:58:48,user28,80.74.21.121,success,Germany,Mac,3,Normal
+2025-07-17 19:50:48,user46,56.237.178.186,success,India,Linux,3,Normal
+2025-07-18 03:16:48,user26,120.185.8.247,success,Brazil,Mac,1,Normal
+2025-07-17 07:37:48,user25,248.79.1.5,success,Brazil,iOS,3,Normal
+2025-07-18 23:34:48,user34,191.91.192.191,failed,UK,Android,16,Brute Force
+2025-07-19 04:12:48,user13,147.16.186.31,success,Brazil,Android,5,Session Hijacking
+2025-07-17 15:48:48,user15,30.234.15.195,success,Germany,Linux,3,Normal
+2025-07-19 03:53:48,user28,144.236.20.243,failed,Brazil,Windows,17,Brute Force
+2025-07-18 13:55:48,user5,48.236.45.10,success,USA,iOS,2,Normal
+2025-07-18 03:01:48,user44,44.246.118.89,success,India,Mac,2,Session Hijacking
+2025-07-19 04:00:48,user23,143.153.195.122,success,USA,Windows,2,Session Hijacking
+2025-07-17 08:13:48,user40,227.164.233.41,success,Japan,Linux,2,Session Hijacking
+2025-07-18 02:22:48,user45,148.145.56.72,success,North Korea,Windows,2,Account Takeover
+2025-07-19 02:13:48,user15,86.103.26.187,success,Japan,Mac,3,Normal
+2025-07-17 12:09:48,user12,228.237.174.164,success,Japan,Android,1,Normal
+2025-07-18 13:48:48,user20,50.41.42.162,success,USA,Windows,3,Session Hijacking
+2025-07-19 03:09:48,user3,136.141.221.21,success,Germany,iOS,1,Normal
+2025-07-18 01:23:48,user1,59.228.82.183,success,India,Unknown,15,Bot Activity
+2025-07-17 09:19:48,user2,181.254.89.180,failed,UK,Android,2,Normal
+2025-07-18 10:27:48,user48,19.2.201.1,success,Germany,Mac,2,Normal
+2025-07-17 08:07:48,user39,230.90.128.206,success,India,Mac,2,Normal
+2025-07-18 06:49:48,user18,53.62.61.132,failed,Brazil,Mac,8,Brute Force
+2025-07-17 17:40:48,user48,110.222.43.37,success,North Korea,Android,3,Account Takeover
+2025-07-19 03:38:48,user50,19.96.201.47,success,Brazil,iOS,3,Normal
+2025-07-18 03:43:48,user17,215.241.58.100,failed,Germany,Windows,9,Brute Force
+2025-07-19 07:06:48,user11,203.178.246.188,success,India,Mac,3,Normal
+2025-07-18 20:39:48,user45,245.210.108.54,success,USA,iOS,3,Normal
+2025-07-17 23:16:48,user38,70.70.168.7,success,Germany,Android,1,Normal
+2025-07-17 21:15:48,user12,18.43.100.47,success,USA,Windows,3,Normal
+2025-07-17 19:47:48,user5,181.168.221.187,success,USA,Mac,2,Normal
+2025-07-19 00:25:48,user49,65.140.185.108,success,Japan,Windows,2,Normal
+2025-07-18 10:37:48,user39,156.206.21.189,failed,Japan,Windows,11,Brute Force
+2025-07-17 23:51:48,user20,94.6.127.169,success,India,iOS,3,Normal
+2025-07-18 16:14:48,user5,4.170.226.116,success,Germany,iOS,3,Normal
+2025-07-18 13:49:48,user3,193.20.126.62,failed,Brazil,Android,15,Brute Force
+2025-07-17 16:47:48,user50,7.34.210.44,success,UK,Mac,3,Normal
+2025-07-18 13:52:48,user24,11.52.197.210,failed,USA,Android,11,Brute Force
+2025-07-19 04:18:48,user8,37.208.17.84,failed,USA,Mac,8,Brute Force
+2025-07-17 16:18:48,user28,108.121.54.252,success,Germany,Linux,1,Normal
+2025-07-17 10:16:48,user29,228.207.206.19,success,USA,Windows,1,Normal
+2025-07-19 02:23:48,user20,112.243.153.12,success,Brazil,Mac,1,Normal
+2025-07-18 00:05:48,user36,160.18.101.47,failed,Germany,Windows,14,Brute Force
+2025-07-17 23:33:48,user26,252.128.120.255,success,China,Linux,2,Account Takeover
+2025-07-18 19:30:48,user29,79.204.98.231,success,UK,iOS,3,Normal
+2025-07-18 00:18:48,user7,138.38.56.110,failed,USA,Windows,11,Brute Force
+2025-07-17 19:54:48,user49,45.19.4.79,success,Germany,iOS,2,Normal
+2025-07-18 05:55:48,user16,236.59.45.106,failed,Brazil,Android,13,Brute Force
+2025-07-19 03:49:48,user18,134.137.173.45,failed,USA,iOS,20,Brute Force
+2025-07-17 16:33:48,user35,22.153.107.52,success,USA,Unknown,11,Bot Activity
+2025-07-18 00:17:48,user34,8.152.34.252,success,USA,Windows,1,Normal
+2025-07-18 04:01:48,user29,118.108.143.216,success,Brazil,Linux,3,Normal
+2025-07-18 12:28:48,user5,174.216.189.31,failed,Germany,iOS,1,Normal
+2025-07-19 07:24:48,user48,55.194.144.63,failed,India,Linux,14,Brute Force
+2025-07-18 02:48:48,user39,166.112.102.178,success,India,Android,1,Normal
+2025-07-18 14:53:48,user37,128.244.245.246,failed,India,Windows,2,Normal
+2025-07-17 07:07:48,user24,246.58.147.195,failed,Japan,Linux,19,Brute Force
+2025-07-19 01:39:48,user48,16.232.62.166,success,USA,iOS,3,Normal
+2025-07-19 04:25:48,user34,95.170.245.216,success,Germany,Android,1,Normal
+2025-07-18 20:13:48,user2,85.72.244.191,success,North Korea,Linux,2,Account Takeover
+2025-07-18 03:09:48,user17,255.164.40.205,failed,USA,Linux,2,Normal
+2025-07-19 02:53:48,user34,42.16.72.234,success,India,Android,2,Normal
+2025-07-18 08:19:48,user44,8.56.19.177,success,UK,Windows,3,Normal
+2025-07-18 07:58:48,user46,227.47.59.43,success,USA,iOS,3,Normal
+2025-07-19 07:16:48,user38,237.92.65.186,success,USA,Windows,2,Normal
+2025-07-18 13:31:48,user44,129.37.151.182,failed,India,Linux,16,Brute Force
+2025-07-17 18:47:48,user40,249.197.225.117,success,USA,Linux,3,Normal
+2025-07-18 23:34:48,user8,135.202.61.224,success,UK,Android,2,Normal
+2025-07-17 10:53:48,user41,183.152.19.81,failed,Germany,Android,12,Brute Force
+2025-07-18 06:46:48,user42,165.26.4.184,failed,India,Android,20,Brute Force
+2025-07-18 15:26:48,user9,114.70.77.252,failed,Brazil,Windows,13,Brute Force
+2025-07-18 08:16:48,user39,225.148.10.186,success,India,Linux,4,Session Hijacking
+2025-07-19 03:41:48,user34,109.24.46.111,success,Japan,Linux,3,Normal
+2025-07-18 23:56:48,user50,81.161.94.245,success,Japan,Android,2,Normal
+2025-07-18 15:54:48,user14,122.227.70.244,failed,Brazil,Mac,9,Brute Force
+2025-07-19 07:39:48,user50,242.196.204.144,success,Brazil,Android,3,Normal
+2025-07-18 13:58:48,user40,110.96.138.29,success,UK,Android,3,Normal
+2025-07-18 16:19:48,user9,152.236.103.180,success,India,Mac,3,Normal
+2025-07-18 12:59:48,user33,177.96.28.204,success,USA,Mac,1,Normal
+2025-07-19 05:16:48,user28,132.33.48.134,success,UK,Linux,1,Normal
+2025-07-18 18:52:48,user11,196.18.184.211,success,Brazil,Android,1,Normal
+2025-07-18 09:56:48,user24,24.219.154.4,failed,Germany,iOS,7,Brute Force
+2025-07-18 15:07:48,user13,40.234.85.30,success,Japan,Linux,2,Normal
+2025-07-19 05:51:48,user45,203.80.70.148,success,UK,Windows,3,Normal
+2025-07-19 05:47:48,user39,134.211.160.171,success,Germany,Mac,1,Normal
+2025-07-17 15:22:48,user42,156.255.244.185,success,Brazil,Mac,1,Normal
+2025-07-19 03:19:48,user15,111.159.171.193,success,India,Linux,1,Normal
+2025-07-18 20:03:48,user41,38.156.209.44,success,Brazil,Linux,3,Normal
+2025-07-19 01:33:48,user35,169.102.33.168,failed,Japan,iOS,12,Brute Force
+2025-07-18 08:25:48,user39,156.234.90.54,success,USA,Linux,3,Normal
+2025-07-17 10:10:48,user31,130.34.182.164,success,Japan,Mac,1,Normal
+2025-07-18 08:59:48,user29,91.5.185.79,success,Germany,Android,1,Normal
+2025-07-19 06:39:48,user42,93.138.115.173,success,Germany,Mac,1,Normal
+2025-07-18 14:53:48,user11,30.196.52.155,success,India,Android,3,Normal
+2025-07-17 07:45:48,user45,151.165.130.110,success,North Korea,Android,1,Account Takeover
+2025-07-17 06:40:48,user33,17.95.215.20,success,Germany,Mac,2,Normal
+2025-07-17 07:41:48,user26,3.29.205.196,success,USA,Windows,1,Normal
+2025-07-19 04:56:48,user34,5.108.98.15,failed,Germany,Unknown,18,Bot Activity
+2025-07-17 23:44:48,user41,154.219.221.37,success,India,iOS,3,Normal
+2025-07-18 16:43:48,user12,24.206.23.57,success,Japan,Mac,3,Normal
+2025-07-17 06:41:48,user22,122.193.118.128,failed,USA,Mac,17,Brute Force
+2025-07-17 09:32:48,user9,61.2.196.205,success,Brazil,Android,2,Normal
+2025-07-18 08:29:48,user18,225.163.193.76,success,UK,iOS,2,Normal
+2025-07-19 01:38:48,user46,46.202.220.173,success,Japan,Linux,1,Normal
+2025-07-17 15:55:48,user3,54.71.223.144,success,USA,Android,1,Normal
+2025-07-17 14:41:48,user18,202.95.152.221,success,Japan,Mac,3,Normal
+2025-07-17 18:24:48,user50,94.55.244.54,success,UK,Android,3,Normal
+2025-07-18 10:53:48,user35,132.218.11.213,success,UK,Linux,3,Normal
+2025-07-17 10:38:48,user12,225.87.98.93,success,USA,Linux,5,Session Hijacking
+2025-07-18 06:57:48,user9,164.16.101.76,success,USA,iOS,3,Normal
+2025-07-18 10:56:48,user42,68.70.231.40,success,Japan,iOS,3,Normal
+2025-07-17 07:26:48,user42,130.76.50.199,success,India,Windows,2,Normal
+2025-07-18 12:15:48,user5,219.84.11.191,success,Japan,Linux,1,Normal
+2025-07-18 14:56:48,user47,8.151.229.74,success,India,Mac,2,Normal
+2025-07-17 18:14:48,user39,255.92.234.59,success,Brazil,iOS,1,Normal
+2025-07-17 13:47:48,user10,70.248.44.16,success,Japan,Android,1,Normal
+2025-07-17 18:09:48,user1,144.29.1.80,success,India,iOS,1,Normal
+2025-07-19 06:04:48,user15,169.84.5.143,success,India,iOS,3,Normal
+2025-07-18 19:22:48,user6,160.254.73.123,success,Japan,Windows,3,Session Hijacking
+2025-07-18 09:20:48,user41,159.233.223.90,success,Japan,iOS,3,Normal
+2025-07-19 06:11:48,user23,183.111.43.125,success,Brazil,Mac,3,Normal
+2025-07-17 17:47:48,user45,133.186.64.204,failed,Brazil,Unknown,14,Bot Activity
+2025-07-17 22:55:48,user31,194.197.184.16,failed,Japan,Windows,12,Brute Force
+2025-07-17 23:29:48,user4,130.122.224.203,success,UK,Windows,2,Normal
+2025-07-17 15:26:48,user34,186.43.161.224,success,India,Mac,3,Normal
+2025-07-18 02:57:48,user28,163.50.125.161,failed,Germany,Mac,15,Brute Force
+2025-07-17 22:59:48,user10,168.57.38.90,success,UK,Mac,3,Normal
+2025-07-18 03:03:48,user27,26.33.73.105,success,India,Android,1,Normal
+2025-07-18 17:55:48,user21,71.205.60.145,success,UK,Windows,5,Session Hijacking
+2025-07-17 20:20:48,user9,134.142.144.143,success,USA,Windows,1,Normal
+2025-07-17 20:43:48,user24,239.71.137.222,success,Brazil,Linux,3,Normal
+2025-07-19 08:16:48,user14,104.62.191.241,failed,Japan,iOS,2,Normal
+2025-07-17 20:50:48,user11,14.96.93.133,success,Germany,Mac,2,Normal
+2025-07-18 11:31:48,user37,185.157.174.243,success,UK,iOS,3,Normal
+2025-07-17 13:12:48,user4,82.146.113.152,success,Brazil,Linux,3,Normal
+2025-07-19 07:12:48,user3,167.120.81.135,failed,Germany,Windows,9,Brute Force
+2025-07-18 16:33:48,user42,100.208.27.43,success,UK,Linux,2,Normal
+2025-07-18 19:31:48,user17,64.180.80.237,failed,Japan,Mac,16,Brute Force
+2025-07-18 05:04:48,user12,103.112.123.126,success,Brazil,iOS,2,Normal
+2025-07-18 15:37:48,user9,237.90.71.195,failed,Japan,Linux,17,Brute Force
+2025-07-18 19:14:48,user39,46.84.157.112,success,India,Windows,2,Normal
+2025-07-17 11:57:48,user31,144.236.246.127,success,USA,Linux,1,Normal
+2025-07-18 18:45:48,user48,123.191.108.64,success,India,Linux,3,Normal
+2025-07-17 12:09:48,user1,199.39.138.109,success,Japan,Android,2,Session Hijacking
+2025-07-19 07:51:48,user23,213.16.255.170,failed,Japan,Android,11,Brute Force
+2025-07-17 06:23:48,user42,40.62.32.177,success,Germany,Linux,3,Normal
+2025-07-18 12:46:48,user40,19.183.160.131,failed,Brazil,Android,16,Brute Force
+2025-07-17 19:15:48,user6,95.234.88.86,success,USA,Mac,3,Normal
+2025-07-17 18:12:48,user39,254.90.37.176,failed,UK,Android,2,Normal
+2025-07-17 06:29:48,user16,198.234.152.103,success,UK,Android,1,Normal
+2025-07-17 12:49:48,user27,89.182.158.131,success,Germany,Android,2,Normal
+2025-07-19 06:36:48,user7,6.46.6.173,success,India,Unknown,15,Bot Activity
+2025-07-19 06:12:48,user16,185.171.133.114,success,Japan,Mac,1,Normal
+2025-07-18 17:19:48,user44,184.136.170.105,success,India,Android,2,Normal
+2025-07-18 15:14:48,user24,161.158.194.4,success,UK,Android,2,Normal
+2025-07-17 19:44:48,user22,32.28.169.112,failed,USA,Android,8,Brute Force
+2025-07-18 04:40:48,user38,123.212.151.200,success,USA,Unknown,12,Bot Activity
+2025-07-18 19:13:48,user50,203.233.233.120,success,Japan,iOS,1,Normal
+2025-07-17 16:45:48,user12,41.240.143.199,success,Brazil,Linux,2,Session Hijacking
+2025-07-17 19:15:48,user21,175.34.151.172,success,USA,Windows,4,Session Hijacking
+2025-07-17 20:06:48,user23,173.111.224.180,success,Brazil,Linux,2,Normal
+2025-07-17 06:47:48,user45,109.8.176.46,success,Russia,Mac,2,Account Takeover
+2025-07-19 07:39:48,user1,3.123.249.19,success,India,Android,2,Normal
+2025-07-18 21:32:48,user15,19.34.130.244,success,Germany,Windows,3,Normal
+2025-07-18 02:53:48,user35,160.156.175.78,success,UK,Windows,3,Normal
+2025-07-17 10:19:48,user19,110.14.189.205,success,UK,Android,3,Session Hijacking
+2025-07-17 10:45:48,user29,181.61.174.26,success,India,Android,3,Normal
+2025-07-18 06:02:48,user44,24.211.86.21,success,India,Linux,2,Normal
+2025-07-18 06:19:48,user15,127.215.254.235,success,Germany,Linux,3,Normal
+2025-07-17 21:34:48,user41,58.156.144.175,success,Germany,iOS,3,Session Hijacking
+2025-07-19 08:10:48,user6,239.173.3.220,success,USA,Windows,1,Normal
+2025-07-18 18:24:48,user44,16.237.172.61,success,UK,Android,2,Normal
+2025-07-17 19:14:48,user28,79.25.5.108,success,UK,Mac,2,Normal
+2025-07-17 22:30:48,user49,70.209.7.209,success,USA,Linux,1,Normal
+2025-07-18 00:29:48,user38,169.22.47.214,failed,UK,Windows,11,Brute Force
+2025-07-18 02:38:48,user9,201.252.66.48,failed,Germany,Windows,15,Brute Force
+2025-07-18 23:59:48,user42,43.175.153.127,success,Germany,Linux,2,Normal
+2025-07-19 04:11:48,user7,186.166.34.66,success,Germany,Linux,4,Session Hijacking
+2025-07-17 12:06:48,user47,104.119.21.119,failed,UK,iOS,18,Brute Force
+2025-07-18 16:03:48,user24,134.182.98.227,success,UK,Linux,2,Session Hijacking
+2025-07-17 09:37:48,user10,134.226.51.68,success,Japan,Mac,1,Normal
+2025-07-19 01:12:48,user27,180.222.133.54,success,UK,Mac,3,Normal
+2025-07-18 20:29:48,user33,117.59.24.181,success,UK,iOS,3,Normal
+2025-07-19 06:46:48,user27,138.239.3.102,failed,Brazil,Mac,15,Brute Force
+2025-07-18 23:16:48,user14,158.185.80.253,success,USA,Mac,1,Normal
+2025-07-18 09:36:48,user50,99.114.233.169,failed,Germany,Mac,17,Brute Force
+2025-07-17 20:09:48,user37,136.131.37.107,failed,India,Android,18,Brute Force
+2025-07-17 18:11:48,user35,1.41.27.220,success,India,iOS,3,Normal
+2025-07-19 06:59:48,user26,27.103.168.210,success,UK,Unknown,23,Bot Activity
+2025-07-18 06:00:48,user29,27.197.158.222,success,USA,Mac,1,Normal
+2025-07-17 11:50:48,user24,199.78.45.254,success,Germany,Windows,1,Normal
+2025-07-17 15:31:48,user6,46.69.45.203,failed,UK,Windows,20,Brute Force
+2025-07-19 04:34:48,user3,51.33.3.103,success,Germany,Android,3,Normal
+2025-07-18 09:31:48,user19,184.100.137.32,failed,UK,iOS,1,Normal
+2025-07-17 15:54:48,user31,217.102.216.206,failed,Japan,Unknown,12,Bot Activity
+2025-07-19 06:00:48,user15,130.240.23.191,success,UK,Linux,1,Normal
+2025-07-18 12:14:48,user1,108.101.182.190,success,USA,iOS,2,Session Hijacking
+2025-07-17 12:27:48,user48,75.21.217.213,failed,Brazil,Unknown,13,Bot Activity
+2025-07-17 20:15:48,user3,123.233.198.244,success,USA,iOS,2,Session Hijacking
+2025-07-18 22:09:48,user43,225.40.188.40,success,India,Mac,5,Session Hijacking
+2025-07-17 15:59:48,user30,35.45.120.23,success,USA,Linux,2,Normal
+2025-07-17 08:27:48,user13,151.113.99.156,success,UK,iOS,1,Normal
+2025-07-19 00:10:48,user26,152.203.215.207,success,Japan,Unknown,17,Bot Activity
+2025-07-18 23:42:48,user12,242.196.108.114,success,Japan,Linux,2,Normal
+2025-07-18 11:48:48,user15,161.96.82.178,success,India,Android,2,Normal
+2025-07-18 21:16:48,user32,33.55.131.151,success,India,Linux,2,Normal
+2025-07-17 10:17:48,user16,53.77.149.190,success,UK,Android,1,Normal
+2025-07-17 16:35:48,user5,249.173.123.44,success,India,Android,1,Normal
+2025-07-18 18:53:48,user42,184.172.78.207,success,USA,Mac,3,Session Hijacking
+2025-07-18 22:51:48,user42,1.73.93.15,success,USA,Mac,1,Normal
+2025-07-17 06:29:48,user10,23.173.235.125,failed,Japan,iOS,11,Brute Force
+2025-07-18 01:47:48,user45,55.172.201.44,success,UK,Windows,3,Normal
+2025-07-18 03:15:48,user43,81.159.116.16,success,Brazil,Android,5,Session Hijacking
+2025-07-17 10:06:48,user11,209.95.21.240,failed,Japan,Windows,1,Normal
+2025-07-19 04:05:48,user48,105.250.180.140,success,Germany,iOS,3,Normal
+2025-07-17 14:58:48,user16,44.83.151.43,failed,Brazil,Linux,7,Brute Force
+2025-07-19 07:08:48,user25,44.191.19.164,failed,India,Linux,2,Normal
+2025-07-18 16:02:48,user3,50.149.7.172,success,USA,iOS,1,Normal
+2025-07-18 00:37:48,user44,156.213.79.189,success,UK,Android,1,Normal
+2025-07-18 08:28:48,user11,130.209.104.176,success,UK,Windows,3,Normal
+2025-07-18 20:51:48,user37,181.96.45.187,success,Brazil,iOS,2,Normal
+2025-07-17 18:03:48,user21,202.147.121.78,success,USA,Windows,1,Normal
+2025-07-18 12:23:48,user13,194.53.67.174,success,USA,Android,3,Normal
+2025-07-18 18:49:48,user23,224.176.4.3,success,USA,Unknown,17,Bot Activity
+2025-07-18 21:28:48,user21,89.167.148.24,success,UK,Android,3,Normal
+2025-07-19 07:41:48,user23,112.218.30.91,success,UK,Android,2,Normal
+2025-07-18 21:54:48,user13,251.13.215.186,success,USA,Windows,1,Normal
+2025-07-18 10:51:48,user3,189.146.77.9,success,Japan,Android,1,Normal
+2025-07-19 06:40:48,user23,140.93.251.233,success,Germany,Linux,3,Normal
+2025-07-18 06:22:48,user44,98.170.226.164,success,Brazil,Mac,2,Normal
+2025-07-17 17:54:48,user49,124.154.202.118,failed,Germany,Unknown,16,Bot Activity
+2025-07-18 08:59:48,user34,193.52.41.179,failed,USA,Mac,6,Brute Force
+2025-07-18 08:47:48,user38,232.179.153.28,success,UK,Mac,1,Normal
+2025-07-19 08:15:48,user33,16.98.137.93,success,Germany,Mac,5,Session Hijacking
+2025-07-17 13:25:48,user31,198.224.166.254,success,Brazil,Windows,1,Normal
+2025-07-17 15:38:48,user25,165.112.236.247,failed,UK,Unknown,23,Bot Activity
+2025-07-17 13:53:48,user36,199.39.206.47,success,Germany,Linux,2,Normal
+2025-07-18 07:28:48,user39,166.43.51.15,failed,Brazil,Linux,13,Brute Force
+2025-07-18 01:15:48,user2,193.22.144.247,success,Germany,Mac,2,Normal
+2025-07-19 07:27:48,user37,36.158.43.47,success,USA,Linux,3,Normal
+2025-07-17 06:24:48,user17,8.171.41.91,success,UK,iOS,3,Normal
+2025-07-17 17:16:48,user35,80.221.196.175,failed,Japan,Linux,6,Brute Force
+2025-07-17 14:32:48,user20,132.142.57.170,success,India,Android,3,Normal
+2025-07-17 22:45:48,user22,128.83.82.65,failed,Japan,iOS,8,Brute Force
+2025-07-17 16:40:48,user14,5.64.217.61,success,Japan,Android,2,Session Hijacking
+2025-07-18 16:38:48,user35,184.36.126.220,success,India,Linux,1,Normal
+2025-07-18 23:26:48,user32,67.226.219.175,success,UK,Windows,3,Session Hijacking
+2025-07-18 01:57:48,user15,85.89.120.244,success,North Korea,iOS,3,Account Takeover
+2025-07-19 01:05:48,user20,94.115.82.95,success,Germany,Windows,5,Session Hijacking
+2025-07-17 12:24:48,user48,164.33.224.178,success,Germany,Mac,1,Normal
+2025-07-18 09:34:48,user31,210.118.53.119,success,USA,Android,3,Normal
+2025-07-19 02:58:48,user26,132.25.151.209,success,Germany,Linux,1,Normal
+2025-07-19 02:26:48,user11,162.101.3.170,success,India,Linux,2,Normal
+2025-07-18 21:40:48,user38,11.39.178.70,success,Brazil,iOS,2,Normal
+2025-07-18 13:12:48,user10,83.134.23.117,failed,Japan,Android,16,Brute Force
+2025-07-18 05:18:48,user35,62.55.98.80,success,USA,Windows,1,Normal
+2025-07-19 05:40:48,user10,20.77.218.242,failed,USA,Windows,16,Brute Force
+2025-07-17 17:17:48,user21,247.174.145.189,success,USA,iOS,3,Session Hijacking
+2025-07-17 19:12:48,user6,131.227.55.150,failed,Japan,Mac,17,Brute Force
+2025-07-17 22:05:48,user30,235.57.109.191,success,Russia,Windows,2,Account Takeover
+2025-07-18 16:01:48,user40,175.254.240.140,success,Japan,Android,3,Normal
+2025-07-19 01:14:48,user42,17.239.172.73,success,UK,Mac,2,Normal
+2025-07-18 01:36:48,user19,207.111.35.255,failed,Japan,Mac,19,Brute Force
+2025-07-18 00:19:48,user37,21.179.247.174,success,Germany,iOS,5,Session Hijacking
+2025-07-18 03:38:48,user1,72.40.218.90,success,UK,iOS,3,Session Hijacking
+2025-07-17 08:19:48,user12,173.157.45.114,failed,USA,Android,2,Normal
+2025-07-17 20:05:48,user1,11.230.47.196,failed,UK,Windows,18,Brute Force
+2025-07-18 09:09:48,user9,9.29.123.113,failed,Brazil,iOS,16,Brute Force
+2025-07-19 01:45:48,user23,219.193.195.202,success,India,Windows,2,Session Hijacking
+2025-07-18 21:19:48,user23,223.7.220.97,success,UK,Android,5,Session Hijacking
+2025-07-17 08:22:48,user26,26.115.169.9,success,Germany,Android,2,Normal
+2025-07-17 19:00:48,user16,202.108.224.56,failed,USA,Windows,15,Brute Force
+2025-07-18 04:42:48,user22,87.90.12.87,success,Germany,iOS,3,Normal
+2025-07-17 14:26:48,user10,151.96.178.233,success,Brazil,Android,3,Normal
+2025-07-18 01:30:48,user7,4.232.78.89,failed,USA,Windows,3,Normal
+2025-07-17 14:54:48,user17,117.146.87.189,failed,Brazil,Unknown,11,Bot Activity
+2025-07-18 09:56:48,user16,104.241.188.194,success,Brazil,Linux,2,Normal
+2025-07-18 00:33:48,user23,125.241.76.175,success,Brazil,iOS,2,Normal
+2025-07-19 05:41:48,user21,233.198.237.59,success,India,Windows,1,Normal
+2025-07-17 14:11:48,user4,71.90.196.29,success,Brazil,iOS,3,Normal
+2025-07-18 19:28:48,user33,63.99.81.160,success,India,Android,3,Normal
+2025-07-19 04:24:48,user12,50.243.219.56,success,UK,Mac,5,Session Hijacking
+2025-07-17 09:25:48,user47,243.235.132.71,success,UK,Mac,3,Normal
+2025-07-19 04:35:48,user28,61.174.164.242,failed,USA,iOS,12,Brute Force
+2025-07-18 08:32:48,user7,111.28.166.207,success,Brazil,iOS,1,Normal
+2025-07-17 20:06:48,user13,251.142.154.128,success,Japan,Linux,2,Normal
+2025-07-18 16:59:48,user4,96.171.95.89,success,Brazil,Mac,3,Normal
+2025-07-18 09:04:48,user20,79.62.75.197,success,Japan,iOS,3,Normal
+2025-07-19 07:26:48,user22,63.180.69.62,failed,Japan,Windows,18,Brute Force
+2025-07-17 07:33:48,user49,165.185.236.224,success,USA,Windows,1,Normal
+2025-07-17 21:56:48,user36,186.246.136.162,success,UK,iOS,2,Normal
+2025-07-18 06:25:48,user40,131.137.245.254,failed,Brazil,Windows,12,Brute Force
+2025-07-17 16:54:48,user29,65.230.137.162,success,Germany,Mac,1,Normal
+2025-07-17 23:47:48,user5,245.38.27.193,success,Germany,Windows,2,Session Hijacking
+2025-07-18 13:41:48,user31,213.34.251.48,failed,UK,Windows,1,Normal
+2025-07-17 09:57:48,user39,74.80.30.252,failed,India,Mac,6,Brute Force
+2025-07-18 16:01:48,user46,44.152.148.153,success,UK,Linux,1,Normal
+2025-07-18 22:48:48,user2,221.54.31.97,success,UK,Mac,2,Normal
+2025-07-17 11:36:48,user10,248.131.146.195,failed,Brazil,Linux,16,Brute Force
+2025-07-18 05:05:48,user28,136.153.210.49,failed,USA,Android,6,Brute Force
+2025-07-18 11:06:48,user32,9.145.78.49,success,UK,Windows,4,Session Hijacking
+2025-07-18 17:50:48,user19,223.207.184.209,success,India,Android,1,Normal
+2025-07-19 00:40:48,user5,91.213.145.163,success,UK,Windows,2,Session Hijacking
+2025-07-18 01:10:48,user8,247.89.126.220,success,USA,Linux,1,Normal
+2025-07-18 08:55:48,user26,235.18.95.13,success,UK,Linux,3,Session Hijacking
+2025-07-18 14:40:48,user14,101.246.123.95,success,Brazil,Android,2,Normal
+2025-07-17 17:01:48,user39,61.45.103.218,success,Brazil,iOS,2,Session Hijacking
+2025-07-18 22:23:48,user28,232.69.238.236,failed,Brazil,iOS,9,Brute Force
+2025-07-17 23:29:48,user23,248.34.11.4,success,North Korea,iOS,2,Account Takeover
+2025-07-19 02:55:48,user15,100.249.202.12,success,UK,iOS,3,Normal
+2025-07-17 11:06:48,user28,229.140.207.215,success,Brazil,Linux,1,Normal
+2025-07-17 13:37:48,user23,168.143.107.137,success,Japan,Linux,1,Normal
+2025-07-19 02:19:48,user17,227.163.196.61,success,India,Android,2,Normal
+2025-07-17 15:18:48,user37,170.120.168.192,success,USA,Linux,3,Normal
+2025-07-17 12:21:48,user44,154.184.236.141,failed,Japan,Mac,6,Brute Force
+2025-07-18 04:33:48,user10,181.227.72.22,success,Germany,Android,3,Normal
+2025-07-18 18:36:48,user29,34.2.87.28,success,Japan,Android,1,Normal
+2025-07-18 02:59:48,user10,223.204.102.157,failed,Brazil,Windows,12,Brute Force
+2025-07-18 18:29:48,user13,183.146.159.129,success,USA,Android,4,Session Hijacking
+2025-07-18 23:24:48,user23,117.162.245.132,success,Germany,iOS,1,Normal
+2025-07-18 07:46:48,user15,78.118.111.180,success,UK,Android,3,Normal
+2025-07-18 13:41:48,user6,34.94.168.138,success,India,Windows,3,Normal
+2025-07-19 02:03:48,user10,87.144.75.146,failed,USA,Android,16,Brute Force
+2025-07-17 21:51:48,user24,66.58.163.23,failed,India,Windows,14,Brute Force
+2025-07-17 09:21:48,user19,69.101.8.235,failed,Brazil,Android,1,Normal
+2025-07-18 07:05:48,user4,150.85.165.144,failed,India,iOS,1,Normal
+2025-07-19 05:13:48,user23,124.65.14.166,success,India,Linux,2,Normal
+2025-07-17 18:25:48,user35,21.3.26.107,success,North Korea,Android,1,Account Takeover
+2025-07-18 19:12:48,user40,152.54.152.86,success,Japan,Android,3,Normal
+2025-07-18 12:20:48,user11,5.159.22.115,success,Japan,Windows,1,Normal
+2025-07-18 05:05:48,user17,67.255.187.97,success,UK,iOS,3,Normal
+2025-07-17 17:20:48,user14,33.19.50.232,success,India,Windows,2,Normal
+2025-07-17 08:53:48,user45,8.244.173.93,success,Brazil,Mac,1,Normal
+2025-07-18 03:12:48,user10,16.187.38.39,failed,USA,Android,1,Normal
+2025-07-17 11:28:48,user2,196.84.60.9,success,UK,iOS,1,Normal
+2025-07-18 19:29:48,user45,138.152.210.91,failed,Germany,Mac,12,Brute Force
+2025-07-19 02:12:48,user20,133.241.109.193,success,India,Linux,2,Normal
+2025-07-18 18:50:48,user41,159.216.232.134,success,Japan,Linux,2,Normal
+2025-07-18 15:08:48,user48,111.79.18.152,failed,Brazil,iOS,9,Brute Force
+2025-07-17 18:08:48,user1,237.157.60.42,success,India,iOS,1,Normal
+2025-07-17 23:22:48,user2,14.91.87.196,success,USA,Mac,1,Normal
+2025-07-18 17:11:48,user6,34.91.28.74,success,Japan,Linux,2,Session Hijacking
+2025-07-17 13:12:48,user29,219.88.225.224,success,Brazil,Unknown,19,Bot Activity
+2025-07-17 12:33:48,user17,149.200.144.222,success,Japan,Linux,2,Normal
+2025-07-18 19:35:48,user6,78.138.62.211,success,Japan,Mac,3,Normal
+2025-07-17 07:10:48,user42,37.172.15.67,success,USA,Windows,4,Session Hijacking
+2025-07-17 14:21:48,user46,29.228.78.250,success,Germany,Windows,2,Normal
+2025-07-17 07:40:48,user33,48.241.71.149,success,Brazil,iOS,2,Normal
+2025-07-18 17:28:48,user28,94.208.170.167,failed,India,Windows,6,Brute Force
+2025-07-19 06:09:48,user32,129.217.228.151,success,North Korea,iOS,1,Account Takeover
+2025-07-19 07:26:48,user4,110.221.109.120,success,USA,Windows,2,Normal
+2025-07-17 18:40:48,user8,81.158.242.96,success,China,Windows,2,Account Takeover
+2025-07-18 19:29:48,user24,165.146.14.90,success,Germany,Android,3,Normal
+2025-07-19 02:11:48,user47,188.118.202.171,failed,UK,Unknown,25,Bot Activity
+2025-07-18 03:32:48,user33,249.60.108.145,failed,India,iOS,1,Normal
+2025-07-17 15:23:48,user46,101.92.75.107,failed,USA,Android,14,Brute Force
+2025-07-18 22:34:48,user49,190.141.49.82,success,Brazil,Android,1,Normal
+2025-07-18 19:37:48,user49,68.190.168.227,failed,India,Unknown,20,Bot Activity
+2025-07-18 20:14:48,user25,215.236.34.20,success,USA,iOS,2,Session Hijacking
+2025-07-19 01:17:48,user47,45.233.16.64,success,USA,iOS,2,Normal
+2025-07-17 10:59:48,user30,142.67.4.3,success,Germany,Mac,1,Normal
+2025-07-17 10:09:48,user35,42.72.13.13,success,Russia,iOS,2,Account Takeover
+2025-07-17 17:07:48,user4,2.162.200.49,success,India,Windows,2,Session Hijacking
+2025-07-19 03:53:48,user40,217.104.24.108,success,Germany,Linux,2,Normal
+2025-07-17 21:25:48,user28,21.125.206.247,success,India,Android,1,Normal
+2025-07-18 17:55:48,user9,246.196.227.46,success,Germany,iOS,2,Normal
+2025-07-19 06:39:48,user44,173.50.134.147,success,UK,iOS,3,Normal
+2025-07-17 22:35:48,user21,47.247.92.102,failed,USA,Unknown,14,Bot Activity
+2025-07-18 11:18:48,user26,164.80.96.241,success,North Korea,Linux,3,Account Takeover
+2025-07-18 07:13:48,user47,137.152.206.108,failed,India,Android,12,Brute Force
+2025-07-18 07:08:48,user5,127.101.198.90,success,UK,Mac,1,Normal
+2025-07-18 08:36:48,user10,123.86.112.191,success,India,Mac,3,Normal
+2025-07-17 07:12:48,user28,139.251.238.150,success,India,iOS,3,Normal
+2025-07-18 10:31:48,user27,70.8.175.135,success,Japan,Android,3,Normal
+2025-07-17 07:42:48,user26,194.43.208.119,failed,UK,Android,19,Brute Force
+2025-07-18 22:20:48,user5,186.20.49.150,success,Japan,Linux,3,Normal
+2025-07-17 15:13:48,user14,238.245.153.17,failed,Germany,Unknown,24,Bot Activity
+2025-07-18 11:00:48,user18,114.58.192.239,failed,USA,Linux,10,Brute Force
+2025-07-18 23:08:48,user46,111.189.68.176,failed,Germany,Unknown,10,Bot Activity
+2025-07-18 01:46:48,user43,57.135.145.127,success,UK,Linux,3,Session Hijacking
+2025-07-18 07:06:48,user22,194.117.11.64,success,Japan,Windows,2,Session Hijacking
+2025-07-18 10:05:48,user11,201.223.26.127,failed,UK,Windows,6,Brute Force
+2025-07-17 17:54:48,user6,241.13.131.24,success,North Korea,Mac,1,Account Takeover
+2025-07-17 20:26:48,user3,79.230.90.112,success,India,Linux,2,Normal
+2025-07-17 23:37:48,user13,50.26.48.104,success,UK,Android,1,Normal
+2025-07-17 14:21:48,user18,194.72.59.206,success,China,iOS,3,Account Takeover
+2025-07-18 15:27:48,user32,62.28.138.197,success,Germany,Linux,2,Session Hijacking
+2025-07-18 23:16:48,user7,121.163.199.34,success,Russia,Linux,3,Account Takeover
+2025-07-19 01:33:48,user18,227.155.216.168,success,Japan,Mac,3,Normal
+2025-07-18 01:53:48,user19,13.56.206.122,success,Brazil,iOS,3,Normal
+2025-07-18 07:02:48,user6,26.53.179.186,success,UK,Mac,5,Session Hijacking
+2025-07-17 13:12:48,user3,93.152.185.208,failed,USA,Android,6,Brute Force
+2025-07-17 13:59:48,user4,254.234.204.227,success,USA,Android,2,Normal
+2025-07-18 13:05:48,user3,246.109.129.21,success,USA,Android,2,Normal
+2025-07-17 16:29:48,user12,179.82.155.163,success,India,iOS,2,Session Hijacking
+2025-07-18 23:48:48,user34,88.158.224.46,success,Brazil,iOS,5,Session Hijacking
+2025-07-17 20:18:48,user41,75.215.243.254,success,USA,Linux,5,Session Hijacking
+2025-07-17 11:28:48,user21,157.102.192.181,success,India,Unknown,20,Bot Activity
+2025-07-18 23:47:48,user31,196.227.25.240,success,Germany,Linux,3,Normal
+2025-07-19 04:29:48,user23,49.124.35.177,failed,Germany,iOS,2,Normal
+2025-07-17 07:47:48,user19,9.210.190.180,success,Germany,Windows,1,Normal
+2025-07-17 19:06:48,user50,238.99.54.186,success,UK,Android,1,Normal
+2025-07-17 22:31:48,user11,193.53.145.18,success,Brazil,Android,2,Normal
+2025-07-18 06:05:48,user40,77.150.103.62,success,Japan,Linux,2,Normal
+2025-07-18 04:18:48,user30,132.235.177.106,success,Brazil,iOS,1,Normal
+2025-07-17 18:42:48,user48,34.166.76.214,success,Germany,iOS,1,Normal
+2025-07-17 21:11:48,user3,90.183.240.198,success,UK,iOS,2,Normal
+2025-07-19 00:54:48,user7,206.54.98.137,success,India,iOS,2,Session Hijacking
+2025-07-19 02:37:48,user39,26.139.44.12,success,India,Android,3,Normal
+2025-07-17 10:42:48,user21,157.20.243.229,failed,Brazil,Android,10,Brute Force
+2025-07-18 22:37:48,user4,143.135.77.214,success,Russia,Android,3,Account Takeover
+2025-07-18 19:58:48,user39,81.98.225.144,success,India,Android,1,Normal
+2025-07-18 21:26:48,user34,144.116.137.186,success,Germany,Android,2,Normal
+2025-07-18 13:06:48,user38,45.72.184.196,success,UK,Android,2,Normal
+2025-07-18 13:51:48,user21,217.217.132.22,success,Germany,Windows,3,Normal
+2025-07-19 03:12:48,user46,207.209.101.128,success,Russia,Windows,3,Account Takeover
+2025-07-18 02:53:48,user35,217.134.28.106,success,India,Mac,2,Normal
+2025-07-18 19:38:48,user21,152.193.181.192,failed,USA,Android,3,Normal
+2025-07-18 03:01:48,user41,16.61.24.18,failed,USA,iOS,1,Normal
+2025-07-18 10:49:48,user4,223.113.215.18,failed,Germany,iOS,11,Brute Force
+2025-07-19 03:30:48,user39,144.173.164.38,success,UK,Linux,5,Session Hijacking
+2025-07-19 04:39:48,user1,30.119.88.5,success,UK,Mac,2,Normal
+2025-07-18 00:33:48,user37,53.45.75.108,success,USA,iOS,2,Normal
+2025-07-18 13:06:48,user1,211.131.160.204,success,UK,Linux,2,Session Hijacking
+2025-07-17 12:24:48,user16,250.210.186.191,success,India,iOS,3,Normal
+2025-07-19 05:32:48,user34,30.233.220.62,success,Germany,Android,2,Normal
+2025-07-19 03:36:48,user5,56.107.5.149,success,India,iOS,3,Normal
+2025-07-18 18:08:48,user49,100.195.24.15,failed,India,iOS,1,Normal
+2025-07-18 16:20:48,user17,114.34.116.85,success,India,Android,2,Normal
+2025-07-18 19:25:48,user44,212.54.217.76,failed,Japan,Unknown,13,Bot Activity
+2025-07-19 00:05:48,user33,196.126.227.209,failed,USA,Linux,12,Brute Force
+2025-07-17 11:40:48,user10,97.58.55.236,success,Germany,Linux,4,Session Hijacking
+2025-07-17 15:15:48,user2,174.217.78.72,success,USA,Android,2,Normal
+2025-07-18 11:53:48,user27,149.117.151.71,success,Brazil,Linux,3,Session Hijacking
+2025-07-18 16:40:48,user17,189.51.248.72,success,UK,Unknown,23,Bot Activity
+2025-07-18 18:47:48,user14,61.165.208.51,failed,USA,Unknown,12,Bot Activity
+2025-07-18 15:51:48,user6,94.81.150.131,failed,India,Android,14,Brute Force
+2025-07-18 14:16:48,user3,85.180.207.246,failed,Germany,Mac,11,Brute Force
+2025-07-18 06:11:48,user34,155.214.147.32,success,UK,Mac,4,Session Hijacking
+2025-07-19 04:26:48,user38,168.177.72.70,success,India,Android,2,Session Hijacking
+2025-07-18 19:35:48,user18,156.75.115.35,failed,Germany,Mac,8,Brute Force
+2025-07-17 15:56:48,user44,40.79.195.230,success,North Korea,Mac,3,Account Takeover
+2025-07-18 03:15:48,user21,232.77.99.48,success,USA,Mac,1,Normal
+2025-07-18 22:11:48,user27,77.226.220.62,success,Japan,Android,2,Normal
+2025-07-18 11:22:48,user47,199.200.98.180,success,Japan,Mac,3,Normal
+2025-07-17 21:26:48,user39,86.5.18.45,success,Japan,Windows,1,Normal
+2025-07-18 03:04:48,user39,78.62.194.23,success,Germany,Mac,3,Normal
+2025-07-17 16:08:48,user12,24.9.106.21,success,Japan,iOS,3,Session Hijacking
+2025-07-17 18:11:48,user45,93.161.243.64,success,UK,Android,2,Session Hijacking
+2025-07-17 15:21:48,user23,84.255.204.6,success,North Korea,iOS,3,Account Takeover
+2025-07-18 09:38:48,user29,173.101.184.132,success,Brazil,Mac,1,Normal
+2025-07-17 09:12:48,user50,199.229.246.50,success,Brazil,Android,2,Normal
+2025-07-18 16:47:48,user21,17.5.143.38,failed,India,iOS,1,Normal
+2025-07-18 07:06:48,user22,98.95.32.64,success,Germany,Windows,1,Normal
+2025-07-18 13:58:48,user46,79.51.220.128,success,Brazil,Linux,2,Normal
+2025-07-19 03:47:48,user21,172.210.190.110,failed,UK,Windows,7,Brute Force
+2025-07-18 12:54:48,user43,23.191.227.50,success,UK,Linux,5,Session Hijacking
+2025-07-19 05:30:48,user47,165.188.37.18,success,Brazil,iOS,1,Normal
+2025-07-18 23:14:48,user26,3.122.165.47,failed,USA,Unknown,16,Bot Activity
+2025-07-17 16:35:48,user34,8.143.3.143,success,Germany,Linux,2,Normal
+2025-07-18 21:08:48,user47,203.226.13.131,success,UK,Android,5,Session Hijacking
+2025-07-18 01:34:48,user38,240.185.85.145,success,North Korea,Linux,3,Account Takeover
+2025-07-19 05:48:48,user12,194.93.144.213,success,India,Windows,2,Normal
+2025-07-18 10:43:48,user22,177.43.152.1,failed,Japan,Windows,2,Normal
+2025-07-17 16:48:48,user11,23.211.180.211,success,Brazil,Linux,3,Normal
+2025-07-18 02:03:48,user4,87.234.56.43,success,India,Mac,1,Normal
+2025-07-17 15:08:48,user20,100.7.95.99,failed,Brazil,Android,11,Brute Force
+2025-07-18 20:31:48,user13,104.132.125.34,success,UK,Windows,2,Session Hijacking
+2025-07-18 23:47:48,user19,108.11.41.164,success,UK,Linux,3,Normal
+2025-07-17 10:52:48,user41,169.185.112.224,success,UK,Linux,3,Normal
+2025-07-17 14:12:48,user9,209.113.1.83,success,India,Linux,1,Normal
+2025-07-17 13:22:48,user6,175.104.224.91,success,USA,Windows,3,Normal
+2025-07-18 09:16:48,user37,185.173.192.42,success,UK,Linux,2,Normal
+2025-07-18 06:35:48,user1,254.93.97.134,failed,UK,Mac,6,Brute Force
+2025-07-18 03:34:48,user41,194.16.46.44,success,Brazil,Linux,3,Normal
+2025-07-18 19:16:48,user26,45.252.180.201,success,China,Windows,2,Account Takeover
+2025-07-17 20:34:48,user15,85.49.199.112,success,India,Android,2,Normal
+2025-07-18 07:31:48,user47,109.188.230.85,success,Brazil,Android,1,Normal
+2025-07-17 10:12:48,user3,7.62.228.163,failed,India,iOS,8,Brute Force
+2025-07-19 06:22:48,user3,248.222.180.74,success,India,iOS,1,Normal
+2025-07-19 01:59:48,user7,246.245.216.181,failed,India,Linux,11,Brute Force
+2025-07-17 07:58:48,user6,65.200.213.97,success,Brazil,iOS,1,Normal
+2025-07-18 15:15:48,user34,184.94.76.196,success,Brazil,iOS,2,Normal
+2025-07-18 12:40:48,user44,54.132.215.50,success,Japan,Linux,3,Normal
+2025-07-19 02:17:48,user17,60.72.44.215,success,USA,Android,1,Normal
+2025-07-17 14:03:48,user31,73.36.210.187,failed,Germany,Mac,18,Brute Force
+2025-07-18 00:04:48,user25,249.100.147.53,success,USA,Windows,2,Normal
+2025-07-18 16:57:48,user10,42.245.70.172,failed,UK,Linux,10,Brute Force
+2025-07-18 08:40:48,user32,92.204.46.52,success,UK,iOS,2,Normal
+2025-07-19 05:39:48,user42,93.43.97.171,failed,UK,iOS,10,Brute Force
+2025-07-19 01:36:48,user23,114.100.218.95,success,Brazil,Windows,1,Normal
+2025-07-19 07:02:48,user3,156.233.213.107,success,Brazil,iOS,1,Normal
+2025-07-19 04:09:48,user20,238.136.242.232,success,Japan,iOS,2,Normal
+2025-07-18 05:48:48,user21,88.249.44.159,success,UK,Linux,3,Normal
+2025-07-17 19:40:48,user31,230.41.214.198,success,USA,Linux,1,Normal
+2025-07-17 11:07:48,user19,82.103.235.87,success,India,Mac,2,Normal
+2025-07-17 17:47:48,user37,164.171.22.225,failed,Germany,Mac,1,Normal
+2025-07-18 02:58:48,user39,210.221.80.72,success,USA,iOS,3,Normal
+2025-07-19 00:23:48,user39,170.53.170.250,success,India,Mac,2,Normal
+2025-07-19 00:43:48,user24,127.201.247.152,success,India,iOS,2,Normal
+2025-07-17 11:51:48,user18,71.155.230.245,failed,Brazil,iOS,1,Normal
+2025-07-18 06:10:48,user11,71.150.211.64,failed,Japan,Mac,9,Brute Force
+2025-07-17 21:33:48,user22,212.122.161.228,success,Brazil,Mac,3,Normal
+2025-07-17 19:34:48,user21,195.70.18.225,success,USA,Unknown,24,Bot Activity
+2025-07-17 13:22:48,user5,228.183.110.221,success,India,Android,2,Normal
+2025-07-18 21:25:48,user45,97.71.181.39,success,Japan,Android,3,Session Hijacking
+2025-07-18 02:30:48,user13,202.92.188.199,success,USA,Mac,1,Normal
+2025-07-19 04:18:48,user4,17.5.127.155,failed,UK,Linux,3,Normal
+2025-07-17 13:48:48,user40,64.55.65.164,success,USA,iOS,2,Normal
+2025-07-17 22:39:48,user5,157.12.24.180,failed,UK,Mac,2,Normal
+2025-07-17 07:51:48,user15,94.162.211.170,success,Japan,Windows,1,Normal
+2025-07-17 11:38:48,user28,6.7.41.1,success,India,iOS,2,Normal
+2025-07-17 15:35:48,user45,79.93.113.243,failed,Germany,Windows,6,Brute Force
+2025-07-18 04:31:48,user45,74.109.73.140,success,Germany,Android,1,Normal
+2025-07-17 07:11:48,user34,199.95.180.239,success,Germany,Mac,2,Normal
+2025-07-17 08:04:48,user42,194.92.210.167,failed,Brazil,Mac,16,Brute Force
+2025-07-18 05:24:48,user12,200.192.152.144,failed,UK,Unknown,17,Bot Activity
+2025-07-18 08:59:48,user9,223.63.23.226,failed,Brazil,Unknown,16,Bot Activity
+2025-07-18 15:06:48,user2,196.199.57.178,success,Germany,iOS,1,Normal
+2025-07-18 14:10:48,user8,176.75.224.190,success,USA,Android,2,Normal
+2025-07-19 02:40:48,user4,234.105.31.212,failed,Germany,Unknown,22,Bot Activity
+2025-07-17 14:53:48,user3,15.187.186.133,failed,USA,Windows,8,Brute Force
+2025-07-18 02:23:48,user21,203.63.138.20,success,Brazil,Mac,2,Session Hijacking
+2025-07-18 00:50:48,user11,252.104.249.5,success,Brazil,Android,3,Normal
+2025-07-19 01:14:48,user23,150.240.107.60,success,Germany,Linux,2,Normal
+2025-07-18 16:10:48,user50,128.136.102.202,failed,Germany,Linux,20,Brute Force
+2025-07-18 22:31:48,user17,169.165.176.158,success,Germany,iOS,4,Session Hijacking
+2025-07-18 10:05:48,user34,87.117.63.48,success,USA,Android,2,Normal
+2025-07-18 14:41:48,user13,244.231.67.113,success,UK,Android,5,Session Hijacking
+2025-07-19 01:36:48,user37,39.170.164.233,failed,India,Linux,17,Brute Force
+2025-07-17 23:59:48,user19,142.205.78.196,success,Germany,Windows,2,Normal
+2025-07-17 14:13:48,user48,182.38.75.9,failed,USA,iOS,11,Brute Force
+2025-07-19 05:18:48,user2,114.230.203.105,success,India,Unknown,17,Bot Activity
+2025-07-18 23:40:48,user28,116.247.77.180,success,Germany,Unknown,22,Bot Activity
+2025-07-18 05:07:48,user16,54.255.155.56,failed,Japan,iOS,15,Brute Force
+2025-07-18 02:54:48,user20,204.71.150.215,success,USA,Windows,3,Normal
+2025-07-17 18:42:48,user31,133.178.51.166,success,Japan,Android,1,Normal
+2025-07-17 10:08:48,user17,202.226.234.96,success,China,Android,1,Account Takeover
+2025-07-17 11:56:48,user9,53.159.18.8,success,India,iOS,3,Normal
+2025-07-19 04:21:48,user16,156.202.83.97,failed,UK,Mac,10,Brute Force
+2025-07-18 08:28:48,user20,124.244.134.49,success,India,iOS,2,Normal
+2025-07-17 08:20:48,user50,92.197.175.125,success,Japan,Unknown,23,Bot Activity
+2025-07-17 16:15:48,user10,129.74.174.233,failed,Japan,Windows,2,Normal
+2025-07-17 08:09:48,user6,163.25.192.226,success,UK,iOS,1,Normal
+2025-07-18 19:31:48,user34,37.11.15.65,failed,Brazil,Linux,10,Brute Force
+2025-07-18 04:22:48,user21,74.232.236.47,success,India,Mac,1,Normal
+2025-07-18 00:25:48,user24,249.43.80.24,success,Brazil,Linux,1,Normal
+2025-07-19 05:28:48,user40,243.136.195.187,success,India,iOS,1,Normal
+2025-07-17 21:14:48,user2,51.201.5.202,success,Germany,Android,2,Session Hijacking
+2025-07-17 23:38:48,user23,252.10.58.254,success,Germany,Linux,1,Normal
+2025-07-17 10:55:48,user19,7.140.219.216,success,Brazil,Linux,1,Normal
+2025-07-18 13:33:48,user37,98.162.41.75,success,USA,Mac,2,Normal
+2025-07-19 04:49:48,user7,158.87.107.232,success,UK,Android,1,Normal
+2025-07-17 21:13:48,user6,43.146.152.11,failed,Brazil,Mac,20,Brute Force
+2025-07-18 03:00:48,user31,83.109.133.87,success,UK,Linux,3,Normal
+2025-07-18 21:50:48,user50,20.207.212.53,success,India,Unknown,22,Bot Activity
+2025-07-18 11:29:48,user9,136.239.109.235,success,Japan,Mac,1,Normal
+2025-07-18 10:29:48,user15,168.87.136.203,failed,Japan,Mac,3,Normal
+2025-07-18 12:53:48,user30,8.161.130.198,failed,Brazil,iOS,16,Brute Force
+2025-07-18 10:14:48,user39,6.21.95.224,failed,Brazil,Android,12,Brute Force
+2025-07-18 23:37:48,user5,137.129.237.24,failed,Japan,Unknown,22,Bot Activity
+2025-07-17 23:39:48,user15,66.232.95.186,failed,India,Mac,1,Normal
+2025-07-18 07:01:48,user3,75.57.26.69,success,Brazil,Linux,3,Normal
+2025-07-18 20:07:48,user46,76.103.91.75,success,Brazil,Linux,1,Normal
+2025-07-17 10:28:48,user7,76.85.250.90,success,USA,Android,2,Normal
+2025-07-18 01:18:48,user34,252.130.131.107,success,UK,Windows,1,Normal
+2025-07-19 02:36:48,user23,254.152.81.87,success,Brazil,Mac,2,Normal
+2025-07-18 15:21:48,user4,63.74.57.135,failed,India,Windows,19,Brute Force
+2025-07-17 21:10:48,user8,71.229.164.110,success,India,Linux,3,Normal
+2025-07-18 09:10:48,user48,82.112.253.152,success,USA,Windows,3,Session Hijacking
+2025-07-17 17:51:48,user23,183.147.45.232,success,USA,Mac,3,Session Hijacking
+2025-07-18 15:32:48,user45,130.243.185.131,failed,USA,Unknown,20,Bot Activity
+2025-07-18 11:08:48,user28,76.193.28.136,failed,USA,Unknown,13,Bot Activity
+2025-07-18 19:14:48,user38,109.211.162.31,success,Japan,Linux,3,Normal
+2025-07-18 02:46:48,user7,27.30.12.253,failed,Germany,Unknown,25,Bot Activity
+2025-07-17 10:54:48,user2,84.119.171.50,failed,Brazil,iOS,1,Normal
+2025-07-18 15:04:48,user23,158.149.216.27,success,USA,Windows,1,Normal
+2025-07-19 02:33:48,user14,241.186.11.154,failed,Japan,Mac,13,Brute Force
+2025-07-18 06:11:48,user21,163.174.17.154,success,India,Unknown,17,Bot Activity
+2025-07-17 12:05:48,user29,249.131.6.37,success,UK,iOS,1,Normal
+2025-07-18 03:30:48,user5,73.80.7.191,success,Japan,Android,2,Normal
+2025-07-19 00:01:48,user40,235.231.105.248,success,Japan,Android,2,Session Hijacking
+2025-07-17 19:00:48,user30,161.157.102.47,success,UK,Android,1,Normal
+2025-07-19 05:15:48,user28,59.200.115.152,failed,Germany,Unknown,23,Bot Activity
+2025-07-17 13:09:48,user21,223.103.183.192,success,Brazil,Android,2,Normal
+2025-07-19 04:59:48,user45,255.108.29.207,success,UK,Mac,3,Normal
+2025-07-17 11:15:48,user20,128.11.22.49,success,USA,Mac,3,Normal
+2025-07-18 16:36:48,user49,72.111.123.34,failed,Japan,Linux,13,Brute Force
+2025-07-18 21:37:48,user20,52.16.166.126,success,Germany,Linux,2,Session Hijacking
+2025-07-17 18:07:48,user25,222.198.161.99,success,USA,Linux,1,Normal
+2025-07-19 02:20:48,user3,167.247.136.27,failed,UK,Android,15,Brute Force
+2025-07-18 16:52:48,user37,53.42.168.1,success,UK,iOS,2,Session Hijacking
+2025-07-17 18:51:48,user47,180.210.34.92,success,UK,iOS,3,Normal
+2025-07-17 20:19:48,user41,8.255.76.11,success,UK,iOS,2,Session Hijacking
+2025-07-18 17:21:48,user21,245.10.195.56,success,Japan,Linux,3,Normal
+2025-07-17 17:47:48,user39,216.34.47.238,success,India,Windows,2,Normal
+2025-07-18 01:47:48,user48,102.39.107.44,success,Russia,Linux,1,Account Takeover
+2025-07-17 12:35:48,user27,73.71.84.100,success,UK,Linux,1,Normal
+2025-07-17 16:49:48,user9,167.206.71.69,success,UK,Linux,1,Normal
+2025-07-19 01:02:48,user27,131.226.187.220,failed,India,Mac,12,Brute Force
+2025-07-17 06:27:48,user26,39.134.172.183,failed,India,iOS,8,Brute Force
+2025-07-18 14:14:48,user26,90.7.206.224,success,UK,Mac,1,Normal
+2025-07-18 04:17:48,user14,249.194.78.242,success,Germany,Windows,2,Normal
+2025-07-18 18:20:48,user48,240.97.100.238,success,Brazil,Android,2,Normal
+2025-07-19 08:15:48,user4,68.232.56.199,success,UK,iOS,1,Normal
+2025-07-17 22:36:48,user23,130.84.212.104,success,USA,Linux,5,Session Hijacking
+2025-07-17 08:39:48,user41,162.182.246.90,failed,Germany,Windows,3,Normal
+2025-07-19 06:00:48,user18,255.130.158.10,success,Japan,Windows,3,Session Hijacking
+2025-07-18 01:50:48,user40,229.101.1.172,success,UK,Android,3,Normal
+2025-07-18 22:55:48,user13,253.103.124.43,success,Germany,Mac,1,Normal
+2025-07-18 04:49:48,user43,55.8.141.31,success,Japan,Linux,3,Normal
+2025-07-17 20:35:48,user45,32.230.117.193,failed,Germany,Unknown,15,Bot Activity
+2025-07-19 00:57:48,user13,46.45.94.29,success,India,iOS,3,Normal
+2025-07-18 23:52:48,user27,152.186.197.86,success,Brazil,Mac,1,Normal
+2025-07-17 19:34:48,user33,112.139.177.5,success,USA,Android,3,Normal
+2025-07-18 13:25:48,user35,145.104.166.33,success,Japan,Linux,3,Normal
+2025-07-17 16:37:48,user34,121.121.57.162,success,Brazil,Windows,2,Normal
+2025-07-19 02:53:48,user38,14.142.31.102,failed,UK,Android,15,Brute Force
+2025-07-19 05:16:48,user46,112.42.173.136,success,India,Mac,2,Normal
+2025-07-19 05:30:48,user25,176.125.70.188,success,Germany,iOS,1,Normal
+2025-07-18 20:29:48,user20,226.119.170.125,success,Germany,Windows,4,Session Hijacking
+2025-07-19 07:22:48,user33,74.2.249.98,failed,Brazil,Android,11,Brute Force
+2025-07-18 02:16:48,user22,116.76.98.189,success,Germany,Android,3,Normal
+2025-07-18 08:52:48,user34,193.152.250.245,success,USA,iOS,2,Normal
+2025-07-18 08:32:48,user47,15.164.173.134,failed,Brazil,Android,8,Brute Force
+2025-07-17 07:32:48,user16,68.102.170.111,success,UK,Android,2,Normal
+2025-07-19 06:27:48,user2,13.189.134.78,success,USA,Windows,1,Normal
+2025-07-18 10:16:48,user26,74.2.22.246,failed,UK,Linux,3,Normal
+2025-07-19 01:59:48,user22,78.115.52.155,success,Germany,Android,3,Normal
+2025-07-19 04:24:48,user50,238.217.203.90,success,Germany,Android,2,Normal
+2025-07-18 23:37:48,user33,141.3.106.28,failed,Germany,Mac,12,Brute Force
+2025-07-17 09:12:48,user15,161.232.149.186,success,UK,Linux,3,Normal
+2025-07-17 14:51:48,user24,227.94.255.60,success,USA,iOS,2,Normal
+2025-07-18 12:19:48,user37,158.67.152.145,success,Japan,Mac,3,Session Hijacking
+2025-07-18 04:25:48,user38,123.13.138.178,success,USA,Android,2,Normal
+2025-07-17 08:36:48,user5,96.57.223.129,failed,India,Android,15,Brute Force
+2025-07-17 23:15:48,user50,175.200.61.22,success,UK,Linux,2,Normal
+2025-07-18 01:30:48,user29,168.100.20.193,success,India,Android,2,Normal
+2025-07-18 03:50:48,user23,253.119.227.87,success,Germany,Mac,2,Session Hijacking
+2025-07-17 15:39:48,user19,38.27.26.197,success,Brazil,Linux,1,Normal
+2025-07-17 22:37:48,user20,83.181.44.202,success,UK,Linux,3,Normal
+2025-07-17 09:48:48,user37,157.251.120.131,success,China,Linux,1,Account Takeover
+2025-07-18 12:38:48,user10,194.158.100.136,success,UK,Android,1,Normal
+2025-07-17 16:45:48,user10,107.121.243.242,failed,UK,Android,16,Brute Force
+2025-07-17 22:51:48,user46,167.207.175.98,failed,UK,Android,7,Brute Force
+2025-07-17 22:06:48,user48,65.24.40.249,success,USA,Windows,3,Normal
+2025-07-17 16:23:48,user7,130.178.46.100,failed,UK,Android,8,Brute Force
+2025-07-18 12:59:48,user43,241.27.159.119,failed,India,Unknown,19,Bot Activity
+2025-07-18 13:41:48,user40,39.202.68.251,success,Japan,Linux,3,Session Hijacking
+2025-07-19 00:13:48,user10,237.77.67.138,success,Brazil,Linux,3,Normal
+2025-07-17 07:38:48,user7,102.117.182.243,failed,USA,Unknown,24,Bot Activity
+2025-07-18 02:58:48,user34,178.61.195.106,success,USA,iOS,2,Normal
+2025-07-19 04:26:48,user1,249.242.92.252,failed,UK,Linux,2,Normal
+2025-07-17 18:45:48,user47,188.73.195.32,success,India,Mac,3,Normal
+2025-07-17 10:09:48,user31,183.237.83.169,success,Brazil,Android,2,Normal
+2025-07-17 19:15:48,user19,127.39.231.123,failed,UK,Windows,19,Brute Force
+2025-07-17 09:32:48,user19,242.41.249.61,success,Brazil,iOS,2,Normal
+2025-07-18 15:35:48,user40,127.25.69.43,success,Brazil,Windows,2,Normal
+2025-07-18 04:53:48,user22,112.254.100.157,success,USA,Mac,4,Session Hijacking
+2025-07-17 11:13:48,user18,84.67.34.58,failed,Japan,Unknown,22,Bot Activity
+2025-07-19 02:54:48,user38,130.229.123.232,failed,Brazil,Android,11,Brute Force
+2025-07-18 23:22:48,user35,183.210.135.195,failed,Germany,iOS,2,Normal
+2025-07-17 18:40:48,user7,25.199.251.49,failed,Brazil,Linux,1,Normal
+2025-07-19 00:28:48,user15,225.22.17.233,failed,Brazil,Mac,19,Brute Force
+2025-07-18 21:13:48,user38,102.252.151.42,success,Brazil,Mac,2,Normal
+2025-07-17 21:29:48,user25,148.252.206.77,failed,UK,iOS,13,Brute Force
+2025-07-18 06:45:48,user33,10.130.66.27,success,Brazil,Windows,2,Normal
+2025-07-17 22:28:48,user20,236.40.180.104,success,Brazil,Windows,3,Normal
+2025-07-17 17:51:48,user23,38.193.135.55,failed,India,Android,16,Brute Force
+2025-07-18 03:32:48,user18,181.201.76.19,success,India,Linux,4,Session Hijacking
+2025-07-18 11:45:48,user44,181.59.12.111,success,Germany,iOS,3,Session Hijacking
+2025-07-19 06:47:48,user35,176.55.110.33,success,Japan,Android,3,Normal
+2025-07-19 08:12:48,user23,195.138.8.14,success,Brazil,Linux,1,Normal
+2025-07-18 05:51:48,user23,13.255.1.158,success,UK,Windows,2,Normal
+2025-07-17 22:42:48,user19,200.207.15.198,success,Germany,Mac,3,Normal
+2025-07-17 11:53:48,user16,43.8.26.237,success,UK,Linux,3,Normal
+2025-07-17 11:50:48,user6,134.255.153.21,success,Japan,Mac,3,Session Hijacking
+2025-07-18 22:22:48,user18,244.16.247.244,success,Russia,Mac,1,Account Takeover
+2025-07-19 02:16:48,user28,214.122.224.125,success,Germany,Linux,2,Session Hijacking
+2025-07-18 09:13:48,user39,54.122.239.120,success,Japan,Windows,3,Normal
+2025-07-17 23:38:48,user2,222.84.244.229,failed,UK,Windows,13,Brute Force
+2025-07-19 04:46:48,user15,25.85.81.106,success,Brazil,Windows,3,Normal
+2025-07-19 02:58:48,user29,83.82.232.114,success,USA,iOS,2,Normal
+2025-07-19 04:19:48,user13,240.163.241.230,success,Germany,Mac,3,Normal
+2025-07-18 13:42:48,user22,15.124.25.29,success,USA,Android,2,Normal
+2025-07-18 10:13:48,user45,244.250.27.119,success,Japan,iOS,1,Normal
+2025-07-18 06:52:48,user24,190.223.66.172,failed,Japan,Linux,19,Brute Force
+2025-07-18 05:04:48,user35,130.23.148.44,success,USA,Mac,1,Normal
+2025-07-18 05:05:48,user15,94.247.151.242,success,Germany,Android,2,Normal
+2025-07-18 16:08:48,user40,190.144.79.226,success,USA,iOS,2,Normal
+2025-07-19 00:15:48,user43,216.12.33.173,success,USA,Windows,1,Normal
+2025-07-18 10:54:48,user29,134.153.52.191,success,Brazil,Unknown,19,Bot Activity
+2025-07-17 23:10:48,user13,57.11.11.6,success,Russia,Android,3,Account Takeover
+2025-07-19 07:21:48,user31,232.49.153.50,failed,UK,Linux,19,Brute Force
+2025-07-18 06:54:48,user10,62.220.188.254,success,Brazil,Linux,2,Normal
+2025-07-18 01:01:48,user8,31.23.197.82,success,Brazil,Linux,4,Session Hijacking
+2025-07-18 23:17:48,user32,230.206.71.245,success,Japan,Windows,3,Normal
+2025-07-17 16:18:48,user2,5.135.82.8,failed,UK,Windows,20,Brute Force
+2025-07-17 10:47:48,user37,141.84.133.69,failed,Brazil,Windows,1,Normal
+2025-07-19 00:50:48,user41,86.111.213.136,success,UK,iOS,3,Session Hijacking
+2025-07-18 21:16:48,user36,210.49.46.127,success,Germany,Windows,2,Normal
+2025-07-17 10:38:48,user3,58.126.216.250,failed,UK,Android,8,Brute Force
+2025-07-19 03:17:48,user31,187.6.1.212,success,USA,Windows,4,Session Hijacking
+2025-07-19 06:41:48,user25,114.215.190.52,failed,UK,iOS,8,Brute Force
+2025-07-18 02:19:48,user3,191.90.203.152,success,Germany,Unknown,15,Bot Activity
+2025-07-17 07:50:48,user10,83.83.26.106,success,Japan,Android,5,Session Hijacking
+2025-07-17 21:06:48,user30,184.124.7.165,success,Germany,Linux,5,Session Hijacking
+2025-07-18 10:16:48,user20,231.233.17.35,success,Germany,iOS,4,Session Hijacking
+2025-07-17 13:33:48,user44,219.118.142.7,success,Germany,Mac,4,Session Hijacking
+2025-07-18 01:15:48,user20,124.149.251.204,failed,India,Linux,2,Normal
+2025-07-18 23:51:48,user35,199.55.55.234,success,Germany,iOS,3,Session Hijacking
+2025-07-19 05:58:48,user30,15.46.25.120,success,UK,Android,4,Session Hijacking
+2025-07-17 14:23:48,user13,48.81.207.206,success,India,Windows,1,Normal
+2025-07-17 09:06:48,user13,198.8.52.11,failed,UK,Windows,18,Brute Force
+2025-07-19 00:02:48,user33,207.103.208.168,success,Brazil,Linux,2,Normal
+2025-07-18 07:34:48,user17,115.123.24.93,success,India,Android,1,Normal
+2025-07-17 10:55:48,user47,239.113.159.69,success,Brazil,Linux,2,Normal
+2025-07-18 21:29:48,user48,101.140.213.76,success,Japan,Android,2,Normal
+2025-07-17 12:52:48,user41,34.56.151.231,success,India,iOS,1,Normal
+2025-07-17 23:19:48,user21,70.129.193.252,success,Brazil,iOS,1,Normal
+2025-07-17 15:33:48,user18,158.22.110.184,success,UK,Linux,1,Normal
+2025-07-17 09:17:48,user19,55.209.233.159,failed,UK,Mac,1,Normal
+2025-07-18 03:34:48,user39,97.22.42.22,success,Japan,Android,3,Normal
+2025-07-18 14:29:48,user47,76.175.61.192,success,USA,Android,2,Normal
+2025-07-17 10:01:48,user45,208.190.209.219,failed,UK,iOS,11,Brute Force
+2025-07-18 14:11:48,user35,140.59.93.157,success,Germany,Mac,2,Normal
+2025-07-18 07:12:48,user39,229.64.165.224,success,Germany,Windows,2,Normal
+2025-07-18 04:59:48,user34,187.109.198.154,success,Brazil,Windows,2,Normal
+2025-07-17 17:23:48,user45,27.184.150.208,failed,India,Windows,20,Brute Force
+2025-07-17 14:34:48,user41,198.37.41.246,failed,Germany,Linux,3,Normal
+2025-07-18 06:48:48,user17,99.119.114.186,success,Japan,Android,2,Normal
+2025-07-18 08:29:48,user28,105.182.88.142,failed,Germany,iOS,2,Normal
+2025-07-18 23:48:48,user45,24.229.157.193,success,Japan,Mac,2,Normal
+2025-07-17 19:20:48,user37,53.101.50.156,success,UK,iOS,2,Normal
+2025-07-18 00:07:48,user40,185.146.236.93,success,India,Windows,3,Normal
+2025-07-19 07:22:48,user24,149.169.39.107,success,USA,Linux,3,Session Hijacking
+2025-07-17 23:28:48,user26,158.191.179.215,success,Germany,Linux,1,Normal
+2025-07-18 03:05:48,user49,83.133.212.74,success,USA,iOS,2,Normal
+2025-07-18 03:59:48,user37,133.221.56.153,success,UK,Linux,1,Normal
+2025-07-18 05:32:48,user43,238.245.59.216,success,India,Unknown,19,Bot Activity
+2025-07-17 17:54:48,user27,138.169.244.176,failed,Germany,Mac,10,Brute Force
+2025-07-17 20:20:48,user34,164.207.198.171,success,USA,iOS,3,Normal
+2025-07-17 16:54:48,user5,134.97.41.72,failed,Brazil,iOS,6,Brute Force
+2025-07-17 22:31:48,user38,31.215.221.182,failed,Brazil,Unknown,15,Bot Activity
+2025-07-17 19:45:48,user13,36.248.192.175,success,UK,Mac,3,Normal
+2025-07-17 12:31:48,user44,148.129.107.251,success,USA,Linux,1,Normal
+2025-07-17 22:59:48,user2,229.173.107.14,success,UK,Mac,3,Normal
+2025-07-18 12:36:48,user27,109.101.138.53,success,USA,Android,1,Normal
+2025-07-19 07:25:48,user24,255.132.37.167,success,North Korea,Android,3,Account Takeover
+2025-07-18 01:19:48,user40,169.105.111.177,success,India,iOS,3,Session Hijacking
+2025-07-18 05:38:48,user36,111.169.163.180,success,India,Android,2,Session Hijacking
+2025-07-17 17:19:48,user41,4.170.189.211,failed,Japan,iOS,19,Brute Force
+2025-07-18 13:44:48,user9,228.176.226.29,failed,Brazil,Mac,1,Normal
+2025-07-18 04:09:48,user42,40.215.154.232,failed,Japan,Android,1,Normal
+2025-07-19 00:59:48,user8,153.163.98.139,success,USA,Android,2,Normal
+2025-07-19 04:42:48,user10,84.130.248.157,success,Germany,Windows,3,Normal
+2025-07-17 10:32:48,user39,72.180.44.203,success,UK,Android,1,Normal
+2025-07-17 16:08:48,user29,92.245.21.188,success,Russia,Mac,3,Account Takeover
+2025-07-18 00:47:48,user34,163.194.85.139,success,India,Android,2,Session Hijacking
+2025-07-18 08:01:48,user8,29.15.149.118,success,Brazil,Mac,3,Normal
+2025-07-19 03:27:48,user48,71.144.98.53,success,Brazil,Mac,3,Normal
+2025-07-17 08:43:48,user11,109.233.125.91,success,Japan,Android,2,Normal
+2025-07-17 17:21:48,user8,66.185.116.95,success,Japan,Windows,2,Normal
+2025-07-17 10:07:48,user4,123.139.168.97,success,Japan,Android,1,Normal
+2025-07-18 16:45:48,user43,21.159.130.18,success,India,Android,1,Normal
+2025-07-19 07:50:48,user15,16.49.235.77,success,Germany,Linux,1,Normal
+2025-07-17 22:10:48,user8,74.72.146.32,success,India,iOS,1,Normal
+2025-07-17 07:33:48,user8,164.35.8.205,success,India,Linux,3,Normal
+2025-07-19 01:01:48,user46,145.250.126.207,failed,Brazil,Android,20,Brute Force
+2025-07-17 23:32:48,user18,175.66.7.230,success,UK,Mac,3,Session Hijacking
+2025-07-18 15:48:48,user38,3.178.193.10,success,USA,Linux,3,Normal
+2025-07-19 01:57:48,user40,64.110.169.112,failed,Japan,iOS,17,Brute Force
+2025-07-18 08:53:48,user6,105.162.73.237,success,Russia,Mac,1,Account Takeover
+2025-07-19 08:17:48,user37,116.50.103.187,success,Brazil,Mac,3,Session Hijacking
+2025-07-17 21:46:48,user22,76.92.9.43,failed,Japan,iOS,11,Brute Force
+2025-07-18 08:25:48,user37,139.16.3.123,success,Brazil,Android,2,Normal
+2025-07-18 19:49:48,user4,110.30.117.65,success,Japan,Windows,3,Normal
+2025-07-17 10:34:48,user20,107.236.204.183,success,USA,Android,2,Normal
+2025-07-19 01:20:48,user12,230.13.31.24,success,India,Android,2,Normal
+2025-07-18 01:47:48,user27,3.230.30.47,success,Japan,Windows,2,Normal
+2025-07-17 22:26:48,user31,255.214.103.24,success,UK,iOS,3,Normal
+2025-07-19 06:21:48,user18,163.173.220.110,success,Russia,Linux,2,Account Takeover
+2025-07-17 20:58:48,user40,21.145.54.35,failed,Germany,Unknown,24,Bot Activity
+2025-07-17 11:28:48,user18,189.111.204.86,success,Germany,Android,3,Normal
+2025-07-18 23:42:48,user6,14.199.147.133,success,India,iOS,1,Normal
+2025-07-18 03:53:48,user42,137.122.176.241,success,India,Mac,2,Normal
+2025-07-18 01:19:48,user6,120.71.36.23,failed,Brazil,Linux,2,Normal
+2025-07-17 13:40:48,user34,148.184.45.6,success,Germany,Windows,3,Normal
+2025-07-17 15:13:48,user13,140.107.149.133,success,India,Android,2,Normal
+2025-07-18 05:09:48,user20,218.210.86.27,success,Brazil,iOS,2,Normal
+2025-07-19 03:48:48,user36,112.111.19.115,success,USA,iOS,3,Normal
+2025-07-18 03:10:48,user25,32.246.141.165,success,India,iOS,1,Normal
+2025-07-18 06:33:48,user35,61.18.207.120,success,UK,iOS,1,Normal
+2025-07-18 20:15:48,user7,251.218.72.137,success,Brazil,Linux,3,Normal
+2025-07-19 01:38:48,user8,242.230.200.114,failed,Brazil,Android,8,Brute Force
+2025-07-17 08:46:48,user34,127.219.112.37,failed,Japan,Mac,1,Normal
+2025-07-17 08:44:48,user33,44.71.109.64,success,India,Mac,1,Normal
+2025-07-18 06:40:48,user40,206.98.47.136,success,Brazil,Windows,1,Normal
+2025-07-19 01:51:48,user42,96.57.69.177,failed,Germany,Linux,18,Brute Force
+2025-07-18 14:47:48,user31,255.145.166.191,success,USA,Linux,4,Session Hijacking
+2025-07-18 00:35:48,user5,199.92.45.174,success,UK,iOS,3,Normal
+2025-07-17 21:55:48,user30,178.13.252.83,failed,UK,Android,8,Brute Force
+2025-07-17 09:14:48,user41,147.229.74.12,success,USA,Mac,1,Normal
+2025-07-17 07:24:48,user31,156.112.8.173,success,USA,Android,1,Normal
+2025-07-17 12:29:48,user43,217.231.47.136,failed,India,Android,10,Brute Force
+2025-07-18 04:27:48,user23,223.93.63.123,success,Russia,Android,1,Account Takeover
+2025-07-18 12:40:48,user21,23.140.62.160,success,UK,Unknown,13,Bot Activity
+2025-07-17 19:47:48,user36,151.251.12.133,success,Germany,iOS,1,Normal
+2025-07-17 18:51:48,user6,97.53.227.138,success,Japan,iOS,3,Normal
+2025-07-17 11:26:48,user11,7.169.222.217,success,Germany,Android,1,Normal
+2025-07-19 05:58:48,user38,127.180.87.224,success,Brazil,Mac,2,Normal
+2025-07-18 17:33:48,user42,127.69.240.147,success,Brazil,Linux,2,Normal
+2025-07-17 18:58:48,user42,107.217.165.117,failed,Japan,Android,2,Normal
+2025-07-18 01:35:48,user1,163.230.171.218,success,Japan,Android,3,Session Hijacking
+2025-07-19 07:02:48,user3,164.62.139.90,success,UK,Mac,2,Normal
+2025-07-18 04:05:48,user3,96.251.225.246,success,Japan,iOS,2,Session Hijacking
+2025-07-18 00:37:48,user28,23.112.194.206,failed,USA,iOS,1,Normal
+2025-07-18 03:20:48,user45,62.235.242.36,success,USA,iOS,2,Session Hijacking
+2025-07-17 08:31:48,user36,147.22.7.253,failed,Germany,Windows,20,Brute Force
+2025-07-18 04:28:48,user22,205.53.72.194,failed,USA,Mac,13,Brute Force
+2025-07-17 07:50:48,user16,92.3.31.158,failed,USA,Android,3,Normal
+2025-07-18 13:49:48,user49,236.248.52.142,success,Brazil,Windows,1,Normal
+2025-07-17 14:59:48,user9,142.79.230.19,success,UK,Mac,1,Normal
+2025-07-17 19:08:48,user41,13.185.221.64,failed,UK,Unknown,23,Bot Activity
+2025-07-17 19:15:48,user15,216.177.246.253,success,Germany,Windows,2,Normal
+2025-07-18 02:10:48,user22,81.161.84.93,success,Japan,Mac,2,Session Hijacking
+2025-07-18 16:46:48,user29,134.161.97.96,success,Russia,Android,1,Account Takeover
+2025-07-18 06:32:48,user42,140.90.139.64,success,Japan,Android,3,Normal
+2025-07-17 08:40:48,user20,231.202.39.15,success,Japan,Linux,1,Normal
+2025-07-17 23:10:48,user8,220.253.91.207,success,UK,Android,2,Normal
+2025-07-18 19:06:48,user47,70.150.8.139,failed,Japan,Android,17,Brute Force
+2025-07-18 18:37:48,user1,111.2.214.202,success,UK,Linux,1,Normal
+2025-07-18 03:43:48,user25,108.36.43.183,failed,UK,Unknown,12,Bot Activity
+2025-07-18 01:47:48,user24,182.29.153.213,success,Germany,Windows,1,Normal
+2025-07-18 08:29:48,user41,154.142.97.203,success,Japan,Android,1,Normal
+2025-07-17 07:54:48,user33,45.66.224.44,success,Germany,iOS,1,Normal
+2025-07-18 01:28:48,user15,88.201.106.66,success,Germany,Linux,3,Session Hijacking
+2025-07-18 00:17:48,user15,172.149.47.223,failed,India,iOS,13,Brute Force
+2025-07-19 07:05:48,user10,118.49.89.76,success,Brazil,Linux,3,Normal
+2025-07-18 06:39:48,user39,15.100.236.33,success,USA,Mac,2,Normal
+2025-07-18 05:03:48,user50,7.232.253.205,success,India,Windows,3,Normal
+2025-07-18 13:25:48,user20,79.107.94.173,failed,UK,Unknown,21,Bot Activity
+2025-07-19 04:42:48,user27,14.200.2.244,success,Brazil,Linux,3,Normal
+2025-07-17 20:01:48,user7,87.25.52.8,success,Japan,Android,1,Normal
+2025-07-18 17:54:48,user47,131.157.100.108,success,USA,Android,1,Normal
+2025-07-17 16:55:48,user46,37.91.180.169,failed,USA,iOS,14,Brute Force
+2025-07-18 22:53:48,user41,206.43.100.67,success,Brazil,iOS,2,Normal
+2025-07-17 19:54:48,user21,187.167.156.6,success,Brazil,iOS,1,Normal
+2025-07-17 18:43:48,user6,184.33.64.146,failed,Brazil,Unknown,21,Bot Activity
+2025-07-18 07:59:48,user46,203.68.89.38,success,India,iOS,3,Normal
+2025-07-17 14:16:48,user22,164.89.49.20,failed,UK,Unknown,25,Bot Activity
+2025-07-19 00:59:48,user19,6.68.173.235,success,Germany,Windows,1,Normal
+2025-07-17 21:11:48,user46,155.66.217.70,success,India,Mac,1,Normal
+2025-07-19 03:52:48,user37,54.81.141.106,success,Brazil,Windows,4,Session Hijacking
+2025-07-18 22:58:48,user27,207.52.192.158,success,UK,Android,3,Normal
+2025-07-18 18:53:48,user39,86.251.68.179,success,Brazil,Linux,1,Normal
+2025-07-18 18:09:48,user8,177.99.196.20,success,USA,iOS,2,Normal
+2025-07-18 10:46:48,user3,104.181.241.29,success,Japan,Windows,2,Normal
+2025-07-19 01:52:48,user44,251.104.225.161,success,UK,Unknown,24,Bot Activity
+2025-07-17 14:27:48,user15,234.84.175.44,success,UK,iOS,3,Normal
+2025-07-17 18:38:48,user14,109.148.199.107,success,Brazil,iOS,2,Session Hijacking
+2025-07-18 07:49:48,user15,169.97.48.219,success,India,Linux,3,Normal
+2025-07-17 07:15:48,user15,138.219.245.112,success,USA,Android,2,Normal
+2025-07-18 09:34:48,user23,202.71.129.32,failed,Japan,Android,18,Brute Force
+2025-07-17 20:57:48,user31,234.35.143.135,success,USA,Linux,3,Normal
+2025-07-18 00:36:48,user20,8.180.62.62,success,Japan,Unknown,14,Bot Activity
+2025-07-18 19:30:48,user37,92.41.3.249,failed,USA,Unknown,17,Bot Activity
+2025-07-18 00:37:48,user43,223.75.82.247,success,China,Android,3,Account Takeover
+2025-07-19 01:31:48,user22,24.31.54.164,success,USA,Windows,2,Normal
+2025-07-17 13:28:48,user50,147.2.174.231,success,Germany,iOS,3,Normal
+2025-07-17 17:32:48,user33,248.227.47.207,success,India,Android,1,Normal
+2025-07-18 07:49:48,user37,166.249.199.93,failed,USA,Windows,12,Brute Force
+2025-07-17 08:54:48,user25,54.183.188.207,success,USA,Mac,3,Normal
+2025-07-18 14:34:48,user35,176.111.122.87,success,India,Mac,2,Normal
+2025-07-18 20:22:48,user41,4.26.70.154,success,Japan,Mac,1,Normal
+2025-07-17 15:40:48,user10,34.63.226.124,failed,India,Mac,11,Brute Force
+2025-07-17 08:08:48,user7,207.244.178.228,failed,USA,iOS,3,Normal
+2025-07-19 05:53:48,user47,83.239.178.253,failed,Brazil,Mac,11,Brute Force
+2025-07-18 19:02:48,user39,180.49.116.117,success,USA,Windows,2,Session Hijacking
+2025-07-18 22:36:48,user30,252.153.21.209,success,India,Unknown,10,Bot Activity
+2025-07-19 07:40:48,user13,92.3.199.119,success,Germany,iOS,2,Normal
+2025-07-18 22:53:48,user8,233.161.101.186,failed,Japan,Windows,10,Brute Force
+2025-07-19 05:20:48,user31,244.119.74.21,success,Brazil,Linux,2,Normal
+2025-07-19 03:46:48,user12,11.36.149.197,success,USA,Unknown,18,Bot Activity
+2025-07-18 03:54:48,user16,23.230.22.240,success,USA,Linux,3,Normal
+2025-07-17 19:36:48,user4,56.109.239.246,failed,UK,Mac,8,Brute Force
+2025-07-17 06:47:48,user9,104.8.109.252,failed,Japan,Linux,1,Normal
+2025-07-17 17:26:48,user48,10.14.102.165,failed,Germany,iOS,17,Brute Force
+2025-07-17 15:30:48,user37,135.160.179.155,success,India,Android,1,Normal
+2025-07-19 01:55:48,user25,37.253.224.216,success,Germany,Android,2,Normal
+2025-07-17 08:36:48,user8,203.74.71.118,success,Japan,Android,2,Normal
+2025-07-17 12:23:48,user35,55.68.251.212,success,UK,Linux,1,Normal
+2025-07-17 10:07:48,user30,70.178.165.151,success,Japan,Android,1,Normal
+2025-07-17 09:38:48,user31,251.82.93.104,failed,Brazil,iOS,13,Brute Force
+2025-07-18 03:53:48,user22,57.35.148.54,success,USA,Linux,1,Normal
+2025-07-17 12:40:48,user22,44.249.67.78,success,USA,Mac,2,Normal
+2025-07-19 02:26:48,user20,84.253.55.157,success,Brazil,Linux,1,Normal
+2025-07-17 20:14:48,user13,99.50.237.32,success,Brazil,Linux,4,Session Hijacking
+2025-07-17 09:35:48,user2,166.45.221.76,success,Germany,iOS,2,Session Hijacking
+2025-07-18 03:50:48,user45,134.199.132.244,success,Germany,iOS,1,Normal
+2025-07-19 02:22:48,user34,121.242.250.85,failed,Brazil,Windows,20,Brute Force
+2025-07-18 03:18:48,user18,42.135.249.100,success,Brazil,iOS,1,Normal
+2025-07-18 14:32:48,user13,247.192.201.124,success,Brazil,Linux,1,Normal
+2025-07-18 07:09:48,user46,121.105.221.117,failed,Brazil,iOS,13,Brute Force
+2025-07-17 15:02:48,user46,158.44.76.204,success,Germany,Windows,2,Normal
+2025-07-18 08:43:48,user46,194.73.6.71,success,Japan,iOS,2,Normal
+2025-07-18 04:34:48,user25,83.214.113.75,success,UK,iOS,5,Session Hijacking
+2025-07-18 14:58:48,user31,102.178.31.217,success,Japan,Mac,4,Session Hijacking
+2025-07-17 14:34:48,user48,182.51.132.14,failed,UK,iOS,13,Brute Force
+2025-07-18 03:07:48,user44,145.87.123.35,success,Japan,Windows,3,Normal
+2025-07-18 01:50:48,user41,251.29.228.111,success,India,Android,3,Normal
+2025-07-17 16:24:48,user40,81.249.200.144,success,Germany,Mac,3,Normal
+2025-07-18 14:03:48,user50,234.228.21.103,success,India,iOS,1,Normal
+2025-07-17 09:38:48,user29,117.47.107.195,success,Brazil,Unknown,25,Bot Activity
+2025-07-19 07:21:48,user40,181.222.41.183,success,Germany,Mac,1,Normal
+2025-07-17 20:38:48,user36,124.227.152.119,success,Germany,Linux,1,Normal
+2025-07-18 11:55:48,user37,198.205.192.54,success,India,Linux,3,Session Hijacking
+2025-07-17 09:39:48,user25,200.130.183.202,success,Russia,iOS,3,Account Takeover
+2025-07-17 12:25:48,user34,166.205.147.178,failed,India,Windows,6,Brute Force
+2025-07-17 17:42:48,user19,64.40.77.229,success,India,Linux,3,Normal
+2025-07-17 18:26:48,user22,92.128.141.218,success,Germany,Windows,3,Normal
+2025-07-18 00:12:48,user17,71.29.122.210,success,Japan,iOS,2,Normal
+2025-07-17 16:26:48,user43,166.111.203.77,success,India,Linux,1,Normal
+2025-07-18 17:50:48,user29,189.32.147.127,success,UK,Windows,1,Normal
+2025-07-17 09:17:48,user47,129.6.23.89,success,UK,Linux,2,Normal
+2025-07-18 14:50:48,user14,14.169.22.150,success,UK,Windows,3,Normal
+2025-07-17 11:33:48,user38,170.109.138.123,failed,India,Unknown,14,Bot Activity
+2025-07-17 22:00:48,user5,152.64.158.151,success,Brazil,iOS,1,Normal
+2025-07-17 16:36:48,user13,228.185.134.61,success,Japan,Mac,3,Normal
+2025-07-18 14:16:48,user35,44.146.116.166,success,Brazil,Linux,2,Normal
+2025-07-18 01:44:48,user17,81.129.231.240,success,Russia,Linux,1,Account Takeover
+2025-07-18 03:42:48,user37,227.46.130.195,success,India,Linux,3,Normal
+2025-07-19 05:09:48,user4,187.66.115.79,success,Japan,Mac,3,Normal
+2025-07-17 22:31:48,user1,124.115.61.110,success,Brazil,Android,1,Normal
+2025-07-17 10:43:48,user1,22.253.169.232,success,Brazil,Windows,3,Normal
+2025-07-18 16:21:48,user39,7.142.50.157,failed,India,Linux,3,Normal
+2025-07-17 14:40:48,user25,168.223.222.33,success,Brazil,Linux,2,Normal
+2025-07-17 07:40:48,user44,183.224.188.137,success,Japan,Mac,2,Normal
+2025-07-17 21:56:48,user36,239.224.163.152,failed,India,iOS,2,Normal
+2025-07-18 04:48:48,user21,47.93.160.202,failed,UK,Windows,11,Brute Force
+2025-07-19 00:51:48,user7,204.140.71.239,success,Germany,iOS,2,Normal
+2025-07-18 19:05:48,user35,78.210.1.127,success,India,Unknown,19,Bot Activity
+2025-07-17 11:43:48,user3,119.69.110.2,success,USA,Windows,3,Normal
+2025-07-17 07:27:48,user32,25.4.21.58,success,UK,Windows,1,Normal
+2025-07-17 18:05:48,user8,161.237.197.119,success,Japan,Android,1,Normal
+2025-07-17 09:15:48,user50,82.82.238.143,success,Germany,iOS,3,Normal
+2025-07-17 18:26:48,user34,254.86.84.64,success,Germany,iOS,3,Normal
+2025-07-18 12:57:48,user8,55.9.96.206,success,UK,Windows,1,Normal
+2025-07-17 23:40:48,user22,200.138.164.54,success,Germany,iOS,3,Normal
+2025-07-17 22:45:48,user11,44.183.125.115,failed,UK,Mac,7,Brute Force
+2025-07-18 02:26:48,user39,112.155.152.18,success,Japan,Linux,1,Normal
+2025-07-18 13:27:48,user33,114.202.241.214,success,Germany,Windows,2,Session Hijacking
+2025-07-17 17:17:48,user28,28.24.102.62,success,Japan,Android,2,Normal
+2025-07-18 17:20:48,user16,110.252.93.192,success,India,Mac,1,Normal
+2025-07-18 06:35:48,user48,178.127.60.112,success,Brazil,Windows,2,Normal
+2025-07-19 05:28:48,user21,212.218.43.207,success,India,Windows,1,Normal
+2025-07-17 19:48:48,user40,51.167.208.200,success,India,iOS,1,Normal
+2025-07-18 22:53:48,user39,122.8.26.130,failed,USA,Android,17,Brute Force
+2025-07-19 04:52:48,user35,88.207.207.237,failed,USA,Windows,1,Normal
+2025-07-17 18:44:48,user11,224.91.204.51,failed,UK,Linux,1,Normal
+2025-07-18 02:47:48,user36,213.67.246.15,success,India,Linux,2,Normal
+2025-07-18 22:49:48,user16,221.181.171.150,success,India,Mac,3,Normal
+2025-07-17 07:30:48,user47,215.47.206.20,success,Germany,iOS,3,Normal
+2025-07-19 06:43:48,user13,238.158.96.49,success,Japan,Linux,3,Normal
+2025-07-18 14:08:48,user10,18.237.197.251,failed,India,Unknown,12,Bot Activity
+2025-07-17 06:20:48,user20,77.62.201.225,failed,Brazil,Android,6,Brute Force
+2025-07-19 05:43:48,user11,123.246.146.81,success,Brazil,Mac,1,Normal
+2025-07-18 13:09:48,user11,195.52.141.199,success,USA,Linux,2,Normal
+2025-07-19 05:12:48,user9,219.135.254.43,failed,Brazil,Windows,2,Normal
+2025-07-18 20:59:48,user17,15.225.241.170,failed,Japan,Mac,15,Brute Force
+2025-07-19 00:21:48,user26,195.82.23.63,success,Russia,Windows,2,Account Takeover
+2025-07-17 17:55:48,user14,219.95.174.224,success,Germany,Linux,4,Session Hijacking
+2025-07-18 09:28:48,user2,115.184.132.116,success,Japan,Linux,3,Normal
+2025-07-17 17:23:48,user21,206.241.144.61,success,Germany,Android,1,Normal
+2025-07-17 13:39:48,user10,105.94.166.162,success,India,Mac,3,Session Hijacking
+2025-07-17 21:22:48,user47,194.171.20.115,success,China,Mac,2,Account Takeover
+2025-07-17 13:41:48,user39,203.98.65.255,success,UK,iOS,2,Normal
+2025-07-18 22:16:48,user15,34.183.84.40,success,Brazil,Android,2,Normal
+2025-07-19 06:23:48,user14,20.59.141.219,success,USA,Android,2,Normal
+2025-07-18 19:46:48,user25,200.148.160.67,success,India,Android,1,Normal
+2025-07-17 12:43:48,user30,58.122.36.251,success,Japan,Android,2,Normal
+2025-07-18 12:27:48,user22,18.177.93.127,success,Germany,Windows,3,Normal
+2025-07-18 13:20:48,user16,174.28.193.59,success,Brazil,Windows,4,Session Hijacking
+2025-07-17 08:31:48,user33,86.51.91.178,success,Germany,Mac,2,Normal
+2025-07-18 06:56:48,user40,166.201.39.53,success,India,iOS,2,Normal
+2025-07-18 14:33:48,user26,164.99.204.192,failed,Japan,iOS,14,Brute Force
+2025-07-17 20:07:48,user4,97.49.144.120,success,USA,iOS,2,Normal
+2025-07-19 06:46:48,user40,109.39.176.165,success,Germany,Mac,3,Normal
+2025-07-17 23:49:48,user43,66.250.154.135,success,Brazil,Unknown,20,Bot Activity
+2025-07-17 11:28:48,user38,101.133.42.99,success,Japan,Android,1,Normal
+2025-07-17 10:21:48,user2,185.163.202.223,success,UK,iOS,2,Normal
+2025-07-18 19:10:48,user14,12.124.238.69,success,UK,Windows,1,Normal
+2025-07-18 01:50:48,user46,152.99.249.143,success,Russia,iOS,2,Account Takeover
+2025-07-17 22:04:48,user13,20.3.67.4,success,Brazil,iOS,2,Normal
+2025-07-17 23:55:48,user15,34.60.230.233,success,UK,Windows,2,Normal
+2025-07-18 02:09:48,user38,10.217.123.224,success,Germany,Linux,2,Normal
+2025-07-18 09:32:48,user29,229.29.181.229,success,China,Linux,3,Account Takeover
+2025-07-18 17:58:48,user14,152.186.231.63,success,Brazil,Windows,3,Session Hijacking
+2025-07-17 21:14:48,user12,107.88.187.59,success,USA,Mac,3,Session Hijacking
+2025-07-17 22:44:48,user17,250.237.138.124,success,UK,Windows,2,Normal
+2025-07-19 08:06:48,user18,4.187.192.87,success,Japan,Mac,1,Normal
+2025-07-19 07:15:48,user41,67.27.92.170,success,India,Mac,1,Normal
+2025-07-17 18:21:48,user44,196.85.6.178,failed,Japan,Windows,17,Brute Force
+2025-07-17 11:22:48,user27,68.175.216.162,success,India,Linux,2,Normal
+2025-07-17 11:52:48,user42,22.248.201.238,success,UK,Android,2,Normal
+2025-07-18 02:48:48,user36,82.62.189.18,success,India,Android,2,Normal
+2025-07-19 03:40:48,user19,207.173.221.248,success,UK,Linux,3,Normal
+2025-07-19 04:33:48,user39,210.167.242.124,success,India,Windows,3,Normal
+2025-07-17 07:34:48,user37,255.168.231.223,success,Brazil,Unknown,18,Bot Activity
+2025-07-18 05:24:48,user3,81.120.233.211,success,Japan,iOS,3,Normal
+2025-07-18 10:36:48,user16,50.195.136.253,failed,USA,Unknown,14,Bot Activity
+2025-07-17 20:23:48,user38,22.215.13.168,success,Germany,Android,1,Normal
+2025-07-19 07:33:48,user44,223.5.216.235,failed,Germany,Android,11,Brute Force
+2025-07-18 00:14:48,user14,104.91.166.217,success,Brazil,Linux,2,Normal
+2025-07-18 10:12:48,user46,241.174.12.248,success,Japan,Windows,2,Normal
+2025-07-18 22:51:48,user15,238.237.15.73,success,India,Android,2,Normal
+2025-07-19 06:30:48,user2,107.67.96.97,success,USA,Mac,3,Normal
+2025-07-17 07:36:48,user28,191.178.107.43,success,UK,Windows,3,Normal
+2025-07-19 01:28:48,user19,144.184.139.149,success,Japan,Linux,3,Normal
+2025-07-18 01:51:48,user8,54.242.25.5,failed,Japan,Windows,17,Brute Force
+2025-07-17 06:55:48,user39,51.70.118.146,success,Japan,iOS,5,Session Hijacking
+2025-07-17 13:48:48,user21,85.34.36.230,success,UK,Windows,2,Normal
+2025-07-18 06:09:48,user1,21.84.115.13,success,Germany,Windows,3,Normal
+2025-07-18 17:56:48,user6,43.220.193.69,success,Russia,iOS,2,Account Takeover
+2025-07-18 12:25:48,user29,179.64.56.179,success,USA,Linux,3,Normal
+2025-07-19 03:18:48,user25,131.1.185.217,success,India,iOS,1,Normal
+2025-07-17 20:06:48,user9,197.99.219.190,success,Germany,iOS,3,Normal
+2025-07-19 00:05:48,user21,176.59.170.226,success,Germany,Mac,3,Normal
+2025-07-19 03:49:48,user24,198.103.251.215,failed,India,Mac,9,Brute Force
+2025-07-18 22:47:48,user20,30.30.50.83,success,Brazil,Android,2,Normal
+2025-07-18 12:42:48,user10,3.58.237.30,success,Germany,Unknown,19,Bot Activity
+2025-07-18 10:21:48,user25,135.217.159.106,success,USA,Linux,3,Normal
+2025-07-18 22:18:48,user3,143.180.88.22,success,Japan,iOS,1,Normal
+2025-07-17 20:31:48,user16,123.8.137.136,failed,Germany,iOS,15,Brute Force
+2025-07-17 13:21:48,user28,119.187.255.145,success,Brazil,Linux,3,Normal
+2025-07-18 11:22:48,user50,217.49.45.242,success,UK,Windows,1,Normal
+2025-07-18 10:37:48,user15,206.100.163.172,failed,USA,Linux,18,Brute Force
+2025-07-18 22:23:48,user38,54.212.110.122,success,USA,Android,2,Normal
+2025-07-17 22:34:48,user30,224.205.196.81,success,UK,Android,3,Session Hijacking
+2025-07-19 06:22:48,user35,101.29.161.252,failed,Japan,Linux,3,Normal
+2025-07-17 13:56:48,user17,174.44.173.195,success,UK,Windows,2,Normal
+2025-07-18 08:35:48,user16,173.153.75.45,failed,Germany,iOS,2,Normal
+2025-07-17 10:22:48,user20,105.5.47.117,failed,UK,Android,1,Normal
+2025-07-18 22:29:48,user25,241.182.156.27,failed,India,Unknown,17,Bot Activity
+2025-07-17 13:12:48,user38,198.117.100.1,success,Japan,Linux,2,Normal
+2025-07-19 02:57:48,user12,73.208.24.227,success,Germany,iOS,3,Normal
+2025-07-19 02:03:48,user37,79.118.142.166,success,USA,Windows,1,Normal
+2025-07-17 08:47:48,user17,244.81.13.132,success,India,Windows,2,Normal
+2025-07-19 02:47:48,user24,230.103.18.22,success,USA,Linux,1,Normal
+2025-07-18 14:15:48,user19,195.182.187.235,success,UK,iOS,2,Normal
+2025-07-18 18:03:48,user8,236.182.111.62,success,Germany,Linux,1,Normal
+2025-07-18 00:06:48,user27,199.211.70.115,success,Japan,Linux,3,Normal
+2025-07-17 20:48:48,user30,47.206.155.218,success,USA,Android,2,Normal
+2025-07-18 08:10:48,user9,26.91.108.117,failed,Japan,Linux,13,Brute Force
+2025-07-17 13:35:48,user19,236.245.177.19,success,North Korea,Linux,1,Account Takeover
+2025-07-18 04:34:48,user50,30.153.126.222,success,Brazil,Unknown,12,Bot Activity
+2025-07-17 15:52:48,user46,154.28.61.64,success,USA,iOS,1,Normal
+2025-07-17 20:37:48,user11,78.66.242.123,success,North Korea,iOS,1,Account Takeover
+2025-07-17 13:15:48,user36,69.206.210.96,failed,Germany,Android,18,Brute Force
+2025-07-18 02:08:48,user3,192.54.205.3,success,Brazil,Linux,3,Normal
+2025-07-19 00:29:48,user39,49.23.47.168,failed,USA,Windows,6,Brute Force
+2025-07-17 10:00:48,user5,173.66.243.225,success,USA,iOS,2,Normal
+2025-07-17 18:01:48,user22,133.223.173.36,success,Germany,Linux,2,Normal
+2025-07-17 22:48:48,user36,68.251.181.71,success,Germany,iOS,3,Normal
+2025-07-18 17:21:48,user32,6.9.120.52,success,India,iOS,2,Session Hijacking
+2025-07-17 16:43:48,user42,26.29.244.249,failed,India,iOS,10,Brute Force
+2025-07-18 15:03:48,user22,20.79.175.33,failed,USA,Android,20,Brute Force
+2025-07-18 04:32:48,user6,49.200.227.126,failed,USA,Linux,20,Brute Force
+2025-07-18 23:20:48,user48,190.230.235.50,success,Japan,Mac,1,Normal
+2025-07-17 08:06:48,user24,173.254.180.239,failed,Brazil,Linux,11,Brute Force
+2025-07-18 06:03:48,user2,112.192.11.182,success,North Korea,Mac,2,Account Takeover
+2025-07-17 09:02:48,user1,189.182.71.137,success,UK,Mac,3,Normal
+2025-07-19 04:33:48,user28,177.246.41.126,success,North Korea,Mac,3,Account Takeover
+2025-07-18 22:21:48,user9,118.225.62.16,failed,Brazil,Mac,3,Normal
+2025-07-17 23:25:48,user33,170.188.237.130,success,USA,iOS,3,Normal
+2025-07-18 09:09:48,user7,183.98.168.253,failed,Brazil,Mac,1,Normal
+2025-07-18 11:57:48,user33,160.63.208.229,success,Brazil,Windows,2,Normal
+2025-07-18 19:47:48,user38,121.184.248.30,failed,India,Mac,3,Normal
+2025-07-18 23:06:48,user25,73.199.148.27,success,Germany,Linux,1,Normal
+2025-07-17 13:38:48,user43,29.137.231.177,success,India,Windows,3,Session Hijacking
+2025-07-17 23:32:48,user22,182.116.222.52,success,India,Mac,2,Normal
+2025-07-18 01:32:48,user29,123.158.124.162,success,Germany,Windows,2,Normal
+2025-07-18 20:31:48,user8,62.92.75.174,success,Brazil,Mac,5,Session Hijacking
+2025-07-17 17:25:48,user18,229.176.187.240,failed,Japan,iOS,13,Brute Force
+2025-07-17 21:15:48,user9,251.85.252.208,success,Germany,Android,3,Session Hijacking
+2025-07-18 23:15:48,user27,42.208.106.156,success,North Korea,Linux,1,Account Takeover
+2025-07-17 13:50:48,user37,121.76.11.62,success,Brazil,Android,3,Normal
+2025-07-19 06:49:48,user41,54.173.161.15,failed,UK,Mac,18,Brute Force
+2025-07-18 23:10:48,user31,99.161.116.149,success,UK,iOS,1,Normal
+2025-07-18 02:29:48,user18,21.223.63.148,success,Russia,iOS,2,Account Takeover
+2025-07-17 11:14:48,user30,89.18.73.108,failed,Germany,Unknown,13,Bot Activity
+2025-07-17 12:32:48,user37,206.111.223.132,success,Japan,Android,2,Normal
+2025-07-19 07:05:48,user29,173.149.20.196,success,North Korea,Windows,3,Account Takeover
+2025-07-18 02:01:48,user13,90.165.109.12,failed,Japan,Mac,10,Brute Force
+2025-07-17 23:34:48,user7,4.201.159.39,success,Germany,Unknown,22,Bot Activity
+2025-07-18 10:21:48,user21,177.89.153.231,success,UK,iOS,5,Session Hijacking
+2025-07-17 22:34:48,user30,20.100.138.6,success,Germany,Android,2,Normal
+2025-07-17 12:25:48,user43,81.60.119.193,success,India,Mac,1,Normal
+2025-07-18 00:23:48,user45,245.5.201.54,failed,Japan,Windows,19,Brute Force
+2025-07-18 12:40:48,user37,45.122.65.24,success,Germany,Linux,1,Normal
+2025-07-19 03:53:48,user32,77.255.93.5,success,Japan,Linux,1,Normal
+2025-07-17 18:21:48,user47,250.132.48.212,success,Germany,Android,1,Normal
+2025-07-17 09:40:48,user40,159.109.32.207,failed,India,Mac,17,Brute Force
+2025-07-18 09:05:48,user40,14.206.221.217,success,USA,Android,1,Normal
+2025-07-18 00:03:48,user36,70.169.185.180,failed,Japan,Linux,20,Brute Force
+2025-07-19 02:02:48,user22,72.111.94.192,success,UK,Linux,2,Normal
+2025-07-18 07:29:48,user36,156.170.210.188,success,Germany,iOS,1,Normal
+2025-07-17 23:23:48,user10,147.220.70.115,success,USA,Windows,2,Normal
+2025-07-17 23:28:48,user25,147.244.85.126,success,India,Windows,3,Normal
+2025-07-19 05:59:48,user41,49.55.198.142,failed,India,iOS,16,Brute Force
+2025-07-18 15:43:48,user41,148.245.202.149,failed,UK,Windows,2,Normal
+2025-07-18 13:06:48,user15,120.25.98.77,success,Brazil,Mac,3,Normal
+2025-07-17 18:59:48,user4,9.106.76.191,success,China,iOS,3,Account Takeover
+2025-07-18 08:51:48,user8,239.24.145.194,success,Brazil,iOS,3,Normal
+2025-07-17 07:30:48,user24,65.73.156.6,success,India,Linux,3,Session Hijacking
+2025-07-18 03:33:48,user42,96.223.44.214,success,Japan,iOS,3,Normal
+2025-07-18 07:22:48,user27,167.174.247.158,failed,Germany,Mac,2,Normal
+2025-07-18 04:05:48,user4,202.211.13.44,success,USA,Linux,3,Normal
+2025-07-18 01:49:48,user30,75.128.229.135,failed,UK,Mac,18,Brute Force
+2025-07-18 00:51:48,user12,241.218.26.67,success,Brazil,Android,3,Normal
+2025-07-18 15:58:48,user11,92.63.139.196,success,India,Android,1,Normal
+2025-07-17 21:13:48,user37,106.228.14.173,success,India,Mac,2,Normal
+2025-07-17 15:57:48,user20,179.3.147.49,success,Japan,iOS,2,Normal
+2025-07-17 21:45:48,user18,150.176.158.119,success,India,Mac,2,Normal
+2025-07-18 17:46:48,user24,178.115.225.8,success,Brazil,iOS,3,Session Hijacking
+2025-07-19 07:34:48,user43,64.68.62.23,success,Germany,Mac,1,Normal
+2025-07-17 16:15:48,user39,217.74.37.83,failed,Japan,Android,19,Brute Force
+2025-07-18 17:50:48,user14,2.84.43.43,success,UK,Android,1,Normal
+2025-07-19 05:52:48,user25,184.244.151.237,success,India,Android,3,Normal
+2025-07-19 03:04:48,user42,80.145.141.69,success,UK,iOS,2,Normal
+2025-07-17 18:10:48,user48,63.191.222.138,failed,Japan,Android,16,Brute Force
+2025-07-17 17:48:48,user50,54.40.85.59,success,Japan,Mac,2,Normal
+2025-07-19 04:56:48,user34,68.201.202.31,success,Japan,iOS,1,Normal
+2025-07-17 08:14:48,user20,16.215.88.246,success,UK,Android,2,Normal
+2025-07-17 23:30:48,user42,209.190.8.70,success,Brazil,Mac,2,Normal
+2025-07-18 14:20:48,user47,78.108.216.91,success,India,iOS,3,Session Hijacking
+2025-07-18 20:22:48,user43,49.194.249.22,success,India,Windows,3,Normal
+2025-07-18 12:06:48,user7,228.218.183.81,success,Brazil,Android,1,Normal
+2025-07-18 19:18:48,user15,186.63.117.204,failed,USA,Android,15,Brute Force
+2025-07-18 07:13:48,user24,177.24.214.255,success,Brazil,Linux,1,Normal
+2025-07-17 10:26:48,user14,70.233.10.130,success,Brazil,Linux,1,Normal
+2025-07-18 19:42:48,user48,112.209.22.49,success,China,Linux,2,Account Takeover
+2025-07-17 12:38:48,user11,253.101.82.9,success,Germany,Android,3,Normal
+2025-07-19 01:05:48,user27,135.142.129.187,failed,Japan,Android,16,Brute Force
+2025-07-18 15:48:48,user18,15.206.56.48,success,UK,Linux,2,Normal
+2025-07-19 02:13:48,user42,172.140.171.65,success,Brazil,Mac,1,Normal
+2025-07-17 14:48:48,user43,214.53.212.221,success,Russia,Mac,1,Account Takeover
+2025-07-17 13:25:48,user18,190.95.88.142,success,Japan,Android,2,Normal
+2025-07-17 10:32:48,user13,100.8.44.252,success,Japan,Android,1,Normal
+2025-07-18 02:03:48,user47,135.133.57.56,success,Brazil,Mac,2,Normal
+2025-07-17 23:23:48,user25,101.9.229.107,failed,USA,iOS,8,Brute Force
+2025-07-17 20:10:48,user6,170.62.33.62,success,USA,Android,4,Session Hijacking
+2025-07-18 18:07:48,user40,91.120.55.222,success,Germany,iOS,3,Normal
+2025-07-17 13:46:48,user21,198.140.179.54,success,UK,Android,1,Normal
+2025-07-18 22:20:48,user12,232.245.150.50,failed,USA,Windows,1,Normal
+2025-07-18 22:18:48,user10,69.120.128.64,success,USA,Android,1,Normal
+2025-07-18 19:02:48,user11,69.12.59.235,success,USA,Linux,2,Normal
+2025-07-18 08:06:48,user12,190.7.101.104,success,UK,Linux,4,Session Hijacking
+2025-07-18 06:26:48,user36,44.25.157.43,success,Brazil,Linux,1,Normal
+2025-07-18 16:58:48,user50,199.199.12.2,success,Brazil,Mac,3,Normal
+2025-07-18 13:29:48,user43,14.21.55.22,success,Japan,Windows,1,Normal
+2025-07-17 09:18:48,user11,188.157.139.168,success,India,Android,3,Normal
+2025-07-18 17:37:48,user16,39.57.170.248,success,UK,Windows,2,Normal
+2025-07-18 17:03:48,user13,144.116.44.94,success,China,Mac,1,Account Takeover
+2025-07-18 07:07:48,user43,177.103.122.20,success,Brazil,Mac,2,Normal
+2025-07-17 11:56:48,user14,107.163.89.205,success,Brazil,Linux,3,Normal
+2025-07-18 09:09:48,user26,245.110.73.13,success,Brazil,Mac,3,Normal
+2025-07-18 21:04:48,user30,210.16.65.40,success,UK,iOS,5,Session Hijacking
+2025-07-18 05:22:48,user46,207.106.120.62,success,Japan,iOS,1,Normal
+2025-07-18 05:23:48,user35,121.174.72.200,success,India,iOS,3,Normal
+2025-07-18 13:50:48,user46,62.1.237.133,success,India,Linux,2,Normal
+2025-07-18 05:58:48,user18,242.36.99.229,success,USA,Unknown,21,Bot Activity
+2025-07-17 19:52:48,user42,166.34.175.193,success,Germany,Linux,5,Session Hijacking
+2025-07-17 12:17:48,user6,98.241.200.227,success,India,Unknown,22,Bot Activity
+2025-07-18 10:32:48,user19,75.170.186.58,success,India,Windows,3,Normal
+2025-07-18 05:39:48,user31,54.203.247.30,success,India,iOS,1,Normal
+2025-07-18 10:53:48,user34,230.165.20.66,success,Brazil,iOS,3,Normal
+2025-07-18 09:54:48,user2,134.119.72.114,success,Germany,Unknown,23,Bot Activity
+2025-07-18 16:08:48,user35,173.152.120.157,success,Brazil,iOS,1,Normal
+2025-07-18 08:12:48,user42,121.29.34.146,success,USA,Windows,2,Session Hijacking
+2025-07-18 05:48:48,user14,46.159.17.113,failed,Germany,Android,13,Brute Force
+2025-07-18 14:36:48,user15,136.35.222.53,success,UK,Linux,2,Normal
+2025-07-19 04:15:48,user48,155.26.173.53,success,UK,iOS,3,Normal
+2025-07-17 08:02:48,user24,25.188.203.165,success,India,Unknown,21,Bot Activity
+2025-07-19 03:48:48,user10,235.225.173.25,success,India,Linux,2,Normal
+2025-07-17 10:54:48,user1,104.221.102.15,success,Brazil,Linux,4,Session Hijacking
+2025-07-17 20:32:48,user34,238.210.166.104,failed,Japan,Unknown,12,Bot Activity
+2025-07-17 20:17:48,user25,238.253.108.172,success,Brazil,Windows,1,Normal
+2025-07-19 04:28:48,user21,45.171.239.79,success,India,Mac,1,Normal
+2025-07-19 04:29:48,user3,45.133.124.210,success,North Korea,Windows,2,Account Takeover
+2025-07-18 09:32:48,user4,138.221.248.8,success,UK,Android,1,Normal
+2025-07-19 07:01:48,user43,252.5.218.15,success,Brazil,Unknown,18,Bot Activity
+2025-07-19 07:08:48,user28,50.24.79.44,failed,India,Mac,9,Brute Force
+2025-07-17 21:53:48,user29,40.102.62.5,success,Germany,Mac,3,Normal
+2025-07-17 23:21:48,user17,85.131.68.32,success,USA,Mac,2,Normal
+2025-07-17 21:00:48,user1,59.237.248.255,success,Japan,Mac,3,Normal
+2025-07-17 17:25:48,user45,114.111.187.69,success,India,Mac,1,Normal
+2025-07-19 01:25:48,user30,113.30.47.137,success,UK,Linux,3,Normal
+2025-07-17 15:11:48,user14,25.132.73.32,failed,India,iOS,11,Brute Force
+2025-07-18 09:50:48,user24,28.172.74.61,failed,UK,Mac,10,Brute Force
+2025-07-17 23:36:48,user7,172.94.147.5,success,Germany,Windows,1,Normal
+2025-07-18 21:47:48,user21,31.56.25.207,failed,Brazil,Mac,10,Brute Force
+2025-07-18 14:31:48,user12,101.173.41.83,failed,Brazil,Mac,14,Brute Force
+2025-07-18 12:15:48,user31,191.103.125.87,success,India,Android,4,Session Hijacking
+2025-07-17 10:49:48,user24,46.200.194.120,success,USA,iOS,2,Normal
+2025-07-18 12:06:48,user10,22.126.5.217,failed,Japan,Windows,3,Normal
+2025-07-18 17:04:48,user5,170.187.67.36,failed,USA,Unknown,12,Bot Activity
+2025-07-17 11:07:48,user14,186.125.114.75,success,UK,iOS,1,Normal
+2025-07-17 23:24:48,user44,202.8.24.80,success,USA,iOS,1,Normal
+2025-07-17 20:10:48,user22,78.100.10.176,success,UK,Android,3,Normal
+2025-07-19 01:53:48,user6,142.118.103.97,failed,Germany,Android,19,Brute Force
+2025-07-17 09:35:48,user33,154.110.227.96,success,Japan,iOS,2,Normal
+2025-07-17 21:48:48,user39,199.219.132.94,failed,Brazil,Android,10,Brute Force
+2025-07-18 12:25:48,user50,250.51.181.43,success,Germany,Linux,2,Normal
+2025-07-19 02:02:48,user37,6.177.131.50,success,Germany,Android,1,Normal
+2025-07-19 02:10:48,user27,84.194.148.23,success,USA,iOS,2,Normal
+2025-07-17 17:33:48,user8,28.103.248.101,failed,Germany,Linux,12,Brute Force
+2025-07-18 11:43:48,user24,166.86.233.26,failed,UK,Unknown,25,Bot Activity
+2025-07-18 02:32:48,user3,131.99.94.44,success,India,Linux,3,Normal
+2025-07-17 13:36:48,user35,87.156.11.248,failed,Brazil,Linux,1,Normal
+2025-07-18 08:14:48,user44,104.50.240.14,success,India,iOS,5,Session Hijacking
+2025-07-19 04:21:48,user33,158.21.33.87,failed,India,Unknown,17,Bot Activity
+2025-07-18 12:37:48,user20,146.219.82.88,success,Germany,iOS,5,Session Hijacking
+2025-07-17 19:30:48,user10,151.168.123.154,failed,Japan,iOS,6,Brute Force
+2025-07-19 06:16:48,user13,99.34.15.125,success,Japan,Windows,2,Normal
+2025-07-18 15:30:48,user21,185.166.60.25,success,Japan,iOS,2,Normal
+2025-07-19 00:06:48,user19,210.154.97.145,failed,Germany,Windows,11,Brute Force
+2025-07-17 15:34:48,user4,73.33.223.12,failed,Japan,Android,1,Normal
+2025-07-19 06:22:48,user12,43.222.153.48,failed,UK,Android,12,Brute Force
+2025-07-18 05:29:48,user7,38.19.81.10,success,UK,iOS,2,Normal
+2025-07-18 19:02:48,user20,87.23.98.28,success,USA,iOS,1,Normal
+2025-07-18 15:33:48,user46,221.68.221.104,failed,India,Android,2,Normal
+2025-07-17 23:22:48,user8,13.13.8.79,success,Russia,iOS,1,Account Takeover
+2025-07-18 19:39:48,user15,49.198.35.78,failed,UK,Windows,16,Brute Force
+2025-07-18 12:53:48,user36,63.31.103.133,success,UK,Linux,2,Normal
+2025-07-17 23:41:48,user50,105.230.135.44,success,UK,Windows,2,Session Hijacking
+2025-07-18 02:57:48,user28,233.100.91.150,success,USA,Mac,2,Session Hijacking
+2025-07-18 20:32:48,user19,43.111.42.243,success,Brazil,iOS,4,Session Hijacking
+2025-07-18 12:10:48,user34,222.237.24.48,success,Brazil,Mac,2,Normal
+2025-07-18 15:06:48,user37,181.140.33.211,success,Japan,Mac,3,Normal
+2025-07-18 17:08:48,user2,70.155.52.14,success,Germany,Windows,3,Normal
+2025-07-19 03:38:48,user3,52.214.144.203,success,Brazil,Windows,2,Normal
+2025-07-17 16:14:48,user41,120.140.126.69,success,India,Unknown,23,Bot Activity
+2025-07-18 01:57:48,user49,177.154.81.129,success,Germany,Mac,3,Normal
+2025-07-18 16:14:48,user2,27.241.64.203,success,Germany,iOS,1,Normal
+2025-07-18 11:16:48,user47,208.209.252.192,success,Brazil,Mac,3,Normal
+2025-07-17 07:28:48,user50,241.65.108.120,success,North Korea,Linux,1,Account Takeover
+2025-07-18 07:56:48,user41,35.236.205.60,success,Japan,Android,3,Normal
+2025-07-18 14:24:48,user50,66.12.25.226,failed,UK,Android,6,Brute Force
+2025-07-17 16:24:48,user19,69.219.14.141,success,UK,Android,1,Normal
+2025-07-17 11:56:48,user9,67.64.221.107,success,Germany,iOS,4,Session Hijacking
+2025-07-19 01:40:48,user27,79.241.176.1,success,India,Linux,2,Normal
+2025-07-18 23:48:48,user36,92.17.125.16,success,India,Windows,1,Normal
+2025-07-18 13:03:48,user34,245.79.183.189,success,UK,Mac,1,Normal
+2025-07-17 18:07:48,user12,173.1.203.58,success,UK,iOS,4,Session Hijacking
+2025-07-18 09:05:48,user32,225.44.105.237,success,UK,Unknown,25,Bot Activity
+2025-07-17 08:21:48,user28,26.163.100.22,success,Brazil,Android,2,Normal
+2025-07-17 06:43:48,user41,105.18.22.82,success,Germany,Unknown,23,Bot Activity
+2025-07-17 20:07:48,user26,10.205.226.220,success,USA,Mac,1,Normal
+2025-07-17 19:43:48,user39,2.147.112.220,success,India,iOS,1,Normal
+2025-07-19 06:57:48,user13,217.147.254.101,success,USA,Windows,2,Normal
+2025-07-18 03:01:48,user31,175.139.62.220,success,Germany,Windows,1,Normal
+2025-07-18 13:02:48,user11,110.210.40.188,success,North Korea,Windows,3,Account Takeover
+2025-07-18 04:58:48,user5,54.99.115.247,success,UK,Linux,1,Normal
+2025-07-17 19:20:48,user28,42.25.245.26,success,Brazil,Linux,3,Normal
+2025-07-19 01:55:48,user22,64.224.32.177,success,UK,Mac,2,Normal
+2025-07-19 02:52:48,user32,138.50.137.139,failed,USA,Mac,14,Brute Force
+2025-07-18 00:24:48,user31,114.189.227.215,success,Brazil,Windows,2,Normal
+2025-07-19 01:23:48,user39,215.160.65.55,success,Brazil,iOS,3,Session Hijacking
+2025-07-17 09:42:48,user44,62.166.174.93,success,North Korea,iOS,2,Account Takeover
+2025-07-17 09:07:48,user6,94.97.41.45,success,USA,iOS,2,Normal
+2025-07-17 23:54:48,user36,83.217.186.144,success,India,Android,2,Normal
+2025-07-19 05:11:48,user41,3.9.78.14,success,Germany,Linux,2,Normal
+2025-07-17 06:31:48,user50,211.121.244.245,failed,UK,Unknown,25,Bot Activity
+2025-07-18 16:59:48,user44,86.118.100.169,failed,Brazil,Mac,19,Brute Force
+2025-07-17 15:43:48,user43,58.83.180.141,success,Germany,Mac,2,Normal
+2025-07-19 01:45:48,user36,12.167.8.183,failed,USA,Linux,16,Brute Force
+2025-07-17 09:51:48,user44,154.19.181.125,success,UK,Linux,1,Normal
+2025-07-18 16:56:48,user39,171.35.135.148,success,India,Windows,3,Normal
+2025-07-18 06:21:48,user9,158.253.103.130,failed,Brazil,Unknown,10,Bot Activity
+2025-07-18 12:44:48,user19,245.197.10.114,success,Japan,Mac,1,Normal
+2025-07-18 21:12:48,user27,206.94.225.177,failed,UK,Unknown,22,Bot Activity
+2025-07-17 22:07:48,user32,16.237.146.171,success,USA,Android,3,Normal
+2025-07-18 14:15:48,user40,97.169.6.224,failed,USA,iOS,12,Brute Force
+2025-07-18 03:49:48,user32,90.206.241.99,success,Germany,Windows,5,Session Hijacking
+2025-07-17 23:00:48,user9,78.63.205.150,success,UK,Unknown,15,Bot Activity
+2025-07-17 11:13:48,user37,39.179.196.16,success,Russia,iOS,2,Account Takeover
+2025-07-17 21:49:48,user48,167.148.116.216,failed,Brazil,Mac,1,Normal
+2025-07-17 09:29:48,user7,1.167.62.41,success,Japan,Linux,2,Normal
+2025-07-18 00:11:48,user27,174.246.70.83,failed,USA,Unknown,21,Bot Activity
+2025-07-17 15:44:48,user4,16.229.39.74,success,USA,Windows,3,Normal
+2025-07-19 03:34:48,user3,67.173.176.35,success,USA,iOS,1,Normal
+2025-07-17 21:17:48,user2,245.102.238.128,failed,Germany,Linux,3,Normal
+2025-07-18 09:05:48,user21,196.174.26.155,success,Japan,iOS,1,Normal
+2025-07-18 21:38:48,user48,171.18.193.16,success,Japan,Windows,3,Normal
+2025-07-17 14:49:48,user34,24.175.118.217,success,India,Android,2,Normal
+2025-07-17 19:44:48,user46,5.211.43.11,failed,Brazil,Mac,19,Brute Force
+2025-07-17 06:39:48,user34,231.6.231.39,success,Germany,iOS,2,Session Hijacking
+2025-07-17 19:04:48,user6,49.12.245.95,success,UK,iOS,4,Session Hijacking
+2025-07-17 13:01:48,user29,224.193.30.105,success,UK,Mac,3,Normal
+2025-07-18 05:16:48,user3,246.228.191.117,failed,Japan,Android,8,Brute Force
+2025-07-17 20:10:48,user9,247.7.122.144,success,Brazil,Linux,1,Normal
+2025-07-18 08:13:48,user50,223.163.94.132,failed,UK,iOS,7,Brute Force
+2025-07-18 21:18:48,user47,60.31.107.221,failed,Germany,iOS,20,Brute Force
+2025-07-18 04:08:48,user36,130.217.250.54,success,UK,Mac,3,Normal
+2025-07-17 22:08:48,user44,179.128.255.216,success,India,Linux,1,Normal
+2025-07-17 07:30:48,user24,11.153.130.9,failed,USA,Windows,8,Brute Force
+2025-07-18 20:48:48,user50,210.139.215.124,success,Brazil,iOS,2,Normal
+2025-07-18 16:04:48,user32,148.119.74.111,success,UK,Windows,3,Normal
+2025-07-17 20:16:48,user2,216.16.167.84,failed,USA,Android,1,Normal
+2025-07-18 00:56:48,user28,154.236.43.97,failed,Japan,Windows,10,Brute Force
+2025-07-18 02:49:48,user13,100.134.196.234,failed,Brazil,Android,12,Brute Force
+2025-07-18 21:29:48,user24,112.113.47.53,failed,Japan,Linux,1,Normal
+2025-07-18 12:38:48,user33,201.18.93.48,success,USA,Windows,3,Normal
+2025-07-18 06:02:48,user42,173.116.47.49,success,UK,Windows,2,Session Hijacking
+2025-07-17 11:08:48,user34,13.82.90.133,failed,USA,iOS,6,Brute Force
+2025-07-17 18:40:48,user22,44.219.135.120,success,Germany,iOS,3,Normal
+2025-07-18 07:13:48,user49,24.140.127.120,success,Brazil,Linux,2,Normal
+2025-07-18 16:24:48,user33,230.237.17.151,success,Brazil,Android,5,Session Hijacking
+2025-07-18 10:09:48,user15,253.43.38.85,success,India,Linux,1,Normal
+2025-07-19 02:45:48,user9,188.236.109.115,success,UK,Linux,2,Normal
+2025-07-18 09:28:48,user17,93.118.7.197,success,Brazil,iOS,3,Normal
+2025-07-18 17:26:48,user10,91.226.70.239,failed,Brazil,Android,1,Normal
+2025-07-17 22:32:48,user19,53.163.93.88,success,Japan,iOS,2,Normal
+2025-07-17 11:34:48,user12,142.186.86.38,failed,Germany,Windows,2,Normal
+2025-07-19 02:26:48,user48,211.144.211.147,failed,UK,Unknown,13,Bot Activity
+2025-07-17 22:20:48,user2,65.114.184.178,success,Russia,Linux,2,Account Takeover
+2025-07-18 07:26:48,user39,143.209.177.205,failed,Brazil,Mac,18,Brute Force
+2025-07-18 01:41:48,user48,87.199.184.33,success,Brazil,Windows,3,Normal
+2025-07-18 07:28:48,user48,123.97.178.45,success,India,Android,2,Normal
+2025-07-19 06:04:48,user38,204.242.235.246,failed,UK,Android,3,Normal
+2025-07-17 23:40:48,user45,230.250.223.222,success,Germany,Linux,1,Normal
+2025-07-18 11:54:48,user37,226.135.91.181,success,USA,Linux,2,Normal
+2025-07-17 19:55:48,user15,193.222.247.130,success,UK,iOS,3,Normal
+2025-07-17 11:43:48,user41,220.205.85.64,success,India,Windows,2,Normal
+2025-07-18 01:22:48,user5,236.100.204.191,success,North Korea,Mac,2,Account Takeover
+2025-07-18 22:42:48,user41,162.246.14.7,success,Germany,Windows,2,Normal
+2025-07-18 08:47:48,user39,153.127.57.104,success,Japan,iOS,2,Normal
+2025-07-17 21:19:48,user8,63.52.80.51,success,Brazil,Linux,1,Normal
+2025-07-18 17:22:48,user5,110.92.69.179,failed,Germany,Mac,2,Normal
+2025-07-18 04:01:48,user16,99.109.214.220,success,Japan,Windows,2,Normal
+2025-07-18 17:46:48,user14,43.168.112.139,failed,Brazil,Linux,7,Brute Force
+2025-07-17 13:52:48,user39,230.55.248.21,success,UK,Linux,3,Normal
+2025-07-17 17:41:48,user50,238.69.167.231,success,Brazil,Android,2,Normal
+2025-07-17 23:11:48,user14,188.247.187.154,success,Brazil,Mac,1,Normal
+2025-07-18 15:55:48,user15,130.191.238.36,success,Brazil,Android,1,Normal
+2025-07-19 06:03:48,user31,204.57.170.121,success,Brazil,Mac,1,Normal
+2025-07-18 21:43:48,user5,255.187.102.162,success,UK,Windows,2,Normal
+2025-07-17 16:12:48,user46,97.86.103.80,success,Japan,Windows,3,Normal
+2025-07-18 23:41:48,user29,23.179.115.167,success,India,Linux,5,Session Hijacking
+2025-07-18 21:23:48,user5,163.225.96.33,success,Germany,iOS,2,Normal
+2025-07-17 20:02:48,user2,56.244.178.156,success,UK,Mac,2,Normal
+2025-07-17 18:41:48,user14,19.95.52.58,success,India,Linux,2,Session Hijacking
+2025-07-17 10:21:48,user19,130.108.9.2,failed,India,Unknown,10,Bot Activity
+2025-07-17 12:42:48,user32,211.49.198.42,success,Brazil,iOS,3,Normal
+2025-07-17 22:09:48,user38,195.20.7.91,success,Japan,Mac,3,Normal
+2025-07-18 05:28:48,user22,153.199.176.158,failed,India,Linux,12,Brute Force
+2025-07-19 05:45:48,user19,192.64.91.59,success,Japan,Windows,3,Normal
+2025-07-18 00:00:48,user15,166.18.160.201,success,Germany,iOS,1,Normal
+2025-07-17 21:05:48,user26,61.67.158.55,failed,Germany,Linux,8,Brute Force
+2025-07-18 12:46:48,user50,58.26.226.151,success,Germany,Linux,4,Session Hijacking
+2025-07-17 10:23:48,user7,236.51.117.229,failed,Brazil,iOS,17,Brute Force
+2025-07-19 02:15:48,user5,125.194.36.180,failed,India,iOS,6,Brute Force
+2025-07-18 03:40:48,user19,167.223.202.88,success,USA,iOS,2,Normal
+2025-07-19 04:22:48,user27,73.139.68.235,success,USA,Android,2,Normal
+2025-07-17 21:03:48,user26,91.137.172.200,failed,Germany,Windows,10,Brute Force
+2025-07-19 01:59:48,user14,141.159.41.66,success,Germany,Unknown,16,Bot Activity
+2025-07-19 02:15:48,user16,140.82.70.221,success,USA,Windows,3,Normal
+2025-07-18 00:27:48,user15,206.3.231.100,success,UK,Mac,1,Normal
+2025-07-18 10:18:48,user23,99.121.87.229,success,Germany,Linux,2,Normal
+2025-07-18 21:32:48,user24,213.209.245.194,success,Russia,Linux,2,Account Takeover
+2025-07-18 07:12:48,user22,139.230.22.12,failed,Brazil,Mac,1,Normal
+2025-07-17 10:02:48,user16,154.145.174.183,failed,Japan,Windows,2,Normal
+2025-07-18 22:58:48,user3,3.188.218.185,failed,India,Linux,1,Normal
+2025-07-17 13:30:48,user43,180.109.162.156,failed,Germany,Windows,11,Brute Force
+2025-07-19 05:29:48,user20,181.185.126.133,success,Brazil,Mac,3,Normal
+2025-07-18 15:32:48,user7,142.245.218.143,success,North Korea,iOS,2,Account Takeover
+2025-07-18 06:57:48,user3,65.7.100.254,success,USA,Windows,3,Normal
+2025-07-17 23:33:48,user35,198.62.60.135,failed,Brazil,Android,2,Normal
+2025-07-18 11:27:48,user8,87.84.224.4,success,UK,iOS,2,Normal
+2025-07-17 07:22:48,user19,97.168.109.214,success,UK,Windows,2,Normal
+2025-07-18 13:05:48,user22,161.144.6.239,success,India,Unknown,13,Bot Activity
+2025-07-18 07:46:48,user32,6.65.108.253,success,USA,iOS,1,Normal
+2025-07-18 18:17:48,user44,38.147.207.7,success,Japan,Windows,3,Normal
+2025-07-17 13:41:48,user7,34.149.116.198,success,Japan,iOS,3,Normal
+2025-07-18 12:08:48,user43,34.74.10.99,failed,Germany,iOS,1,Normal
+2025-07-18 17:09:48,user5,149.235.108.87,success,India,iOS,3,Session Hijacking
+2025-07-18 02:58:48,user9,89.248.33.6,success,USA,Linux,2,Normal
+2025-07-17 07:52:48,user4,168.235.37.99,success,Russia,Windows,2,Account Takeover
+2025-07-19 07:15:48,user38,128.186.66.214,failed,Germany,Linux,1,Normal
+2025-07-18 04:06:48,user19,106.224.137.143,success,UK,Mac,2,Normal
+2025-07-19 05:05:48,user3,132.142.180.233,failed,Brazil,Mac,1,Normal
+2025-07-17 09:23:48,user25,27.165.82.209,failed,UK,Unknown,20,Bot Activity
+2025-07-17 11:43:48,user46,59.64.185.197,success,India,iOS,2,Normal
+2025-07-17 13:41:48,user39,196.31.50.198,success,UK,Windows,2,Normal
+2025-07-17 13:04:48,user12,117.109.250.180,success,Germany,Android,2,Normal
+2025-07-17 23:45:48,user44,61.7.125.113,success,India,Linux,2,Normal
+2025-07-17 18:02:48,user35,245.205.127.219,success,Japan,Mac,3,Normal
+2025-07-17 22:21:48,user15,248.191.7.110,success,India,Unknown,25,Bot Activity
+2025-07-17 17:33:48,user19,166.250.25.58,success,Brazil,Linux,1,Normal
+2025-07-19 07:56:48,user49,181.119.23.30,success,Brazil,Unknown,23,Bot Activity
+2025-07-18 10:21:48,user10,210.31.91.235,failed,Japan,Windows,10,Brute Force
+2025-07-18 12:11:48,user6,1.202.49.63,success,Japan,Windows,2,Normal
+2025-07-17 23:37:48,user43,241.130.213.157,failed,USA,iOS,3,Normal
+2025-07-18 09:05:48,user12,109.153.241.13,success,Japan,Android,2,Normal
+2025-07-18 20:15:48,user20,231.218.162.152,success,UK,Android,5,Session Hijacking
+2025-07-17 07:18:48,user20,214.155.234.17,success,Brazil,Unknown,18,Bot Activity
+2025-07-17 15:49:48,user29,45.33.185.46,success,Russia,Windows,1,Account Takeover
+2025-07-18 13:49:48,user20,227.215.212.180,success,Brazil,Linux,3,Normal
+2025-07-18 08:23:48,user50,138.54.231.10,failed,Germany,Mac,1,Normal
+2025-07-18 02:03:48,user23,117.3.96.37,success,UK,Mac,2,Normal
+2025-07-19 01:59:48,user40,236.199.73.244,success,Japan,iOS,1,Normal
+2025-07-17 10:44:48,user11,49.78.44.232,success,Germany,Mac,3,Normal
+2025-07-19 02:45:48,user21,254.223.137.23,success,China,iOS,2,Account Takeover
+2025-07-18 04:26:48,user42,39.163.197.209,success,UK,Linux,2,Normal
+2025-07-18 06:45:48,user8,10.174.38.1,success,UK,Windows,3,Normal
+2025-07-18 09:56:48,user20,76.120.221.57,failed,Brazil,iOS,9,Brute Force
+2025-07-18 03:42:48,user24,119.31.170.33,success,UK,Windows,3,Normal
+2025-07-18 15:25:48,user19,217.248.40.136,failed,Germany,Linux,15,Brute Force
+2025-07-17 12:19:48,user12,100.44.174.227,success,USA,Linux,2,Normal
+2025-07-19 03:10:48,user20,199.187.136.198,success,Germany,Windows,2,Session Hijacking
+2025-07-19 05:27:48,user42,234.197.203.26,success,USA,Linux,3,Normal
+2025-07-18 23:28:48,user34,239.55.29.128,failed,India,iOS,17,Brute Force
+2025-07-19 06:22:48,user26,47.91.143.162,success,USA,Linux,1,Normal
+2025-07-17 17:07:48,user27,24.203.215.163,success,Japan,Linux,1,Normal
+2025-07-17 16:57:48,user3,164.184.215.52,success,Germany,Mac,3,Normal
+2025-07-18 18:58:48,user43,68.112.180.161,success,Brazil,Mac,1,Normal
+2025-07-18 20:44:48,user4,212.108.14.212,success,Japan,Linux,3,Normal
+2025-07-18 04:52:48,user3,177.161.206.53,success,USA,Windows,2,Session Hijacking
+2025-07-18 23:37:48,user23,255.185.81.185,success,Japan,Mac,1,Normal
